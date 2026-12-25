@@ -1,0 +1,1497 @@
+2026-12-26 01:18:22,032 | START | server=('127.0.0.1', 9000) | log=./worker_5621.log | csv=./worker_5621.csv
+2026-12-26 01:18:22,032 | JOIN | try=1/20 | rto=0.300
+2026-12-26 01:18:22,032 | SEND | WORKER_JOIN | peer=('127.0.0.1', 9000) | worker=0 | task=0 | attempt=0 | frag=0/1 | bytes=16
+2026-12-26 01:18:22,183 | RECV | JOIN_ACK | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=16
+2026-12-26 01:18:22,183 | REGISTERED | worker=4
+2026-12-26 01:18:22,184 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:22,184 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=3 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:22,188 | TASK_DONE | worker=4 | task=3 | found=0 | nonce=0 | compute_ms=4.082 | idle_ms=0.000 | total_compute_ms=4.082 | total_idle_ms=0.000
+2026-12-26 01:18:22,188 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=3 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:22,339 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=3 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:22,339 | ACKED | task=3 | tries=1 | rto=0.452
+2026-12-26 01:18:22,339 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=7 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:22,341 | TASK_DONE | worker=4 | task=7 | found=0 | nonce=0 | compute_ms=2.494 | idle_ms=150.629 | total_compute_ms=6.576 | total_idle_ms=150.629
+2026-12-26 01:18:22,341 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=7 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:22,384 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:22,492 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=7 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:22,492 | ACKED | task=7 | tries=1 | rto=0.377
+2026-12-26 01:18:22,492 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=11 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:22,494 | TASK_DONE | worker=4 | task=11 | found=0 | nonce=0 | compute_ms=2.285 | idle_ms=150.376 | total_compute_ms=8.861 | total_idle_ms=301.005
+2026-12-26 01:18:22,494 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=11 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:22,584 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:22,644 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=11 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:22,645 | ACKED | task=11 | tries=1 | rto=0.320
+2026-12-26 01:18:22,645 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=15 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:22,646 | TASK_DONE | worker=4 | task=15 | found=1 | nonce=77379 | compute_ms=1.467 | idle_ms=150.500 | total_compute_ms=10.328 | total_idle_ms=451.505
+2026-12-26 01:18:22,646 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=15 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:22,784 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:22,797 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=15 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:22,797 | ACKED | task=15 | tries=1 | rto=0.278
+2026-12-26 01:18:22,797 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=18 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:22,797 | TASK_DONE | worker=4 | task=18 | found=1 | nonce=90947 | compute_ms=0.513 | idle_ms=150.520 | total_compute_ms=10.841 | total_idle_ms=602.025
+2026-12-26 01:18:22,797 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=18 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:22,948 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=18 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:22,948 | ACKED | task=18 | tries=1 | rto=0.246
+2026-12-26 01:18:22,948 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=22 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:22,951 | TASK_DONE | worker=4 | task=22 | found=1 | nonce=113935 | compute_ms=2.369 | idle_ms=150.837 | total_compute_ms=13.210 | total_idle_ms=752.863
+2026-12-26 01:18:22,951 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=22 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:22,985 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:23,101 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=22 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:23,101 | ACKED | task=22 | tries=1 | rto=0.222
+2026-12-26 01:18:23,101 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=26 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:23,104 | TASK_DONE | worker=4 | task=26 | found=0 | nonce=0 | compute_ms=2.437 | idle_ms=150.704 | total_compute_ms=15.647 | total_idle_ms=903.567
+2026-12-26 01:18:23,104 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=26 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:23,185 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:23,254 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=26 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:23,255 | ACKED | task=26 | tries=1 | rto=0.204
+2026-12-26 01:18:23,255 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=31 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:23,255 | TASK_DONE | worker=4 | task=31 | found=1 | nonce=155403 | compute_ms=0.302 | idle_ms=150.621 | total_compute_ms=15.949 | total_idle_ms=1054.188
+2026-12-26 01:18:23,255 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=31 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:23,386 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:23,406 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=31 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:23,406 | ACKED | task=31 | tries=1 | rto=0.200
+2026-12-26 01:18:23,406 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=35 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:23,408 | TASK_DONE | worker=4 | task=35 | found=0 | nonce=0 | compute_ms=2.111 | idle_ms=151.225 | total_compute_ms=18.060 | total_idle_ms=1205.413
+2026-12-26 01:18:23,409 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=35 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:23,559 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=35 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:23,559 | ACKED | task=35 | tries=1 | rto=0.200
+2026-12-26 01:18:23,559 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=39 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:23,560 | TASK_DONE | worker=4 | task=39 | found=1 | nonce=196156 | compute_ms=0.951 | idle_ms=150.759 | total_compute_ms=19.012 | total_idle_ms=1356.172
+2026-12-26 01:18:23,560 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=39 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:23,586 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:23,711 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=39 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:23,713 | ACKED | task=39 | tries=1 | rto=0.200
+2026-12-26 01:18:23,713 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=42 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:23,714 | TASK_DONE | worker=4 | task=42 | found=1 | nonce=211535 | compute_ms=0.733 | idle_ms=152.695 | total_compute_ms=19.744 | total_idle_ms=1508.867
+2026-12-26 01:18:23,714 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=42 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:23,786 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:23,864 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=42 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:23,865 | ACKED | task=42 | tries=1 | rto=0.200
+2026-12-26 01:18:23,865 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=46 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:23,867 | TASK_DONE | worker=4 | task=46 | found=1 | nonce=232211 | compute_ms=1.877 | idle_ms=150.705 | total_compute_ms=21.621 | total_idle_ms=1659.572
+2026-12-26 01:18:23,867 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=46 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:23,987 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:24,017 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=46 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:24,017 | ACKED | task=46 | tries=1 | rto=0.200
+2026-12-26 01:18:24,017 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=49 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:24,019 | TASK_DONE | worker=4 | task=49 | found=1 | nonce=248467 | compute_ms=1.757 | idle_ms=150.643 | total_compute_ms=23.378 | total_idle_ms=1810.215
+2026-12-26 01:18:24,019 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=49 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:24,170 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=49 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:24,170 | ACKED | task=49 | tries=1 | rto=0.200
+2026-12-26 01:18:24,170 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=53 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:24,174 | TASK_DONE | worker=4 | task=53 | found=1 | nonce=269926 | compute_ms=3.978 | idle_ms=150.555 | total_compute_ms=27.356 | total_idle_ms=1960.770
+2026-12-26 01:18:24,174 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=53 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:24,187 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:24,324 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=53 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:24,324 | ACKED | task=53 | tries=1 | rto=0.200
+2026-12-26 01:18:24,325 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=58 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:24,327 | TASK_DONE | worker=4 | task=58 | found=0 | nonce=0 | compute_ms=2.183 | idle_ms=150.557 | total_compute_ms=29.539 | total_idle_ms=2111.327
+2026-12-26 01:18:24,327 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=58 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:24,388 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:24,477 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=58 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:24,477 | ACKED | task=58 | tries=1 | rto=0.200
+2026-12-26 01:18:24,477 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=63 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:24,480 | TASK_DONE | worker=4 | task=63 | found=0 | nonce=0 | compute_ms=2.775 | idle_ms=150.573 | total_compute_ms=32.313 | total_idle_ms=2261.899
+2026-12-26 01:18:24,480 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=63 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:24,588 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:24,631 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=63 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:24,631 | ACKED | task=63 | tries=1 | rto=0.200
+2026-12-26 01:18:24,631 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=67 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:24,633 | TASK_DONE | worker=4 | task=67 | found=0 | nonce=0 | compute_ms=2.171 | idle_ms=150.359 | total_compute_ms=34.484 | total_idle_ms=2412.258
+2026-12-26 01:18:24,633 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=67 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:24,783 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=67 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:24,783 | ACKED | task=67 | tries=1 | rto=0.200
+2026-12-26 01:18:24,783 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=71 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:24,785 | TASK_DONE | worker=4 | task=71 | found=1 | nonce=359368 | compute_ms=1.901 | idle_ms=150.479 | total_compute_ms=36.386 | total_idle_ms=2562.737
+2026-12-26 01:18:24,785 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=71 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:24,788 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:24,936 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=71 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:24,936 | ACKED | task=71 | tries=1 | rto=0.200
+2026-12-26 01:18:24,936 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=75 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:24,938 | TASK_DONE | worker=4 | task=75 | found=1 | nonce=377639 | compute_ms=1.936 | idle_ms=150.731 | total_compute_ms=38.321 | total_idle_ms=2713.468
+2026-12-26 01:18:24,938 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=75 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:24,989 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:25,088 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=75 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:25,089 | ACKED | task=75 | tries=1 | rto=0.200
+2026-12-26 01:18:25,089 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=79 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:25,090 | TASK_DONE | worker=4 | task=79 | found=1 | nonce=397904 | compute_ms=1.152 | idle_ms=150.357 | total_compute_ms=39.474 | total_idle_ms=2863.826
+2026-12-26 01:18:25,090 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=79 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:25,189 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:25,240 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=79 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:25,240 | ACKED | task=79 | tries=1 | rto=0.200
+2026-12-26 01:18:25,241 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=83 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:25,243 | TASK_DONE | worker=4 | task=83 | found=1 | nonce=419142 | compute_ms=2.427 | idle_ms=150.704 | total_compute_ms=41.901 | total_idle_ms=3014.530
+2026-12-26 01:18:25,243 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=83 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:25,389 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:25,394 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=83 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:25,394 | ACKED | task=83 | tries=1 | rto=0.200
+2026-12-26 01:18:25,394 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=87 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:25,395 | TASK_DONE | worker=4 | task=87 | found=1 | nonce=438498 | compute_ms=1.388 | idle_ms=150.385 | total_compute_ms=43.289 | total_idle_ms=3164.914
+2026-12-26 01:18:25,395 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=87 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:25,546 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=87 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:25,546 | ACKED | task=87 | tries=1 | rto=0.200
+2026-12-26 01:18:25,546 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=91 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:25,546 | TASK_DONE | worker=4 | task=91 | found=1 | nonce=455168 | compute_ms=0.078 | idle_ms=150.516 | total_compute_ms=43.367 | total_idle_ms=3315.430
+2026-12-26 01:18:25,546 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=91 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:25,590 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:25,696 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=91 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:25,696 | ACKED | task=91 | tries=1 | rto=0.200
+2026-12-26 01:18:25,697 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=95 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:25,697 | TASK_DONE | worker=4 | task=95 | found=1 | nonce=475950 | compute_ms=0.570 | idle_ms=150.648 | total_compute_ms=43.937 | total_idle_ms=3466.078
+2026-12-26 01:18:25,697 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=95 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:25,790 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:25,847 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=95 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:25,848 | ACKED | task=95 | tries=1 | rto=0.200
+2026-12-26 01:18:25,848 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=99 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:25,849 | TASK_DONE | worker=4 | task=99 | found=1 | nonce=496545 | compute_ms=1.119 | idle_ms=150.521 | total_compute_ms=45.056 | total_idle_ms=3616.599
+2026-12-26 01:18:25,849 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=99 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:25,990 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:26,000 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=99 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:26,000 | ACKED | task=99 | tries=1 | rto=0.200
+2026-12-26 01:18:26,000 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=102 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:26,001 | TASK_DONE | worker=4 | task=102 | found=1 | nonce=511617 | compute_ms=0.703 | idle_ms=150.920 | total_compute_ms=45.758 | total_idle_ms=3767.519
+2026-12-26 01:18:26,001 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=102 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:26,151 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=102 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:26,151 | ACKED | task=102 | tries=1 | rto=0.200
+2026-12-26 01:18:26,151 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=106 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:26,154 | TASK_DONE | worker=4 | task=106 | found=1 | nonce=534030 | compute_ms=3.202 | idle_ms=150.539 | total_compute_ms=48.960 | total_idle_ms=3918.059
+2026-12-26 01:18:26,155 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=106 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:26,191 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:26,305 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=106 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:26,305 | ACKED | task=106 | tries=1 | rto=0.200
+2026-12-26 01:18:26,305 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=111 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:26,305 | TASK_DONE | worker=4 | task=111 | found=1 | nonce=555478 | compute_ms=0.197 | idle_ms=150.445 | total_compute_ms=49.157 | total_idle_ms=4068.504
+2026-12-26 01:18:26,305 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=111 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:26,391 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:26,456 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=111 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:26,456 | ACKED | task=111 | tries=1 | rto=0.200
+2026-12-26 01:18:26,456 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=112 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:26,457 | TASK_DONE | worker=4 | task=112 | found=1 | nonce=560602 | compute_ms=0.583 | idle_ms=150.699 | total_compute_ms=49.741 | total_idle_ms=4219.202
+2026-12-26 01:18:26,457 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=112 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:26,592 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:26,607 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=112 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:26,608 | ACKED | task=112 | tries=1 | rto=0.200
+2026-12-26 01:18:26,608 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=116 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:26,610 | TASK_DONE | worker=4 | task=116 | found=1 | nonce=583251 | compute_ms=2.784 | idle_ms=150.819 | total_compute_ms=52.525 | total_idle_ms=4370.021
+2026-12-26 01:18:26,611 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=116 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:26,761 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=116 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:26,761 | ACKED | task=116 | tries=1 | rto=0.200
+2026-12-26 01:18:26,762 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=120 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:26,762 | TASK_DONE | worker=4 | task=120 | found=1 | nonce=600940 | compute_ms=0.785 | idle_ms=150.857 | total_compute_ms=53.310 | total_idle_ms=4520.878
+2026-12-26 01:18:26,763 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=120 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:26,792 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:26,913 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=120 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:26,913 | ACKED | task=120 | tries=1 | rto=0.200
+2026-12-26 01:18:26,913 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=124 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:26,915 | TASK_DONE | worker=4 | task=124 | found=1 | nonce=622461 | compute_ms=1.231 | idle_ms=150.724 | total_compute_ms=54.541 | total_idle_ms=4671.602
+2026-12-26 01:18:26,915 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=124 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:26,993 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:27,065 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=124 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:27,065 | ACKED | task=124 | tries=1 | rto=0.200
+2026-12-26 01:18:27,065 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=129 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:27,068 | TASK_DONE | worker=4 | task=129 | found=1 | nonce=648295 | compute_ms=2.868 | idle_ms=150.607 | total_compute_ms=57.409 | total_idle_ms=4822.209
+2026-12-26 01:18:27,068 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=129 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:27,193 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:27,219 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=129 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:27,219 | ACKED | task=129 | tries=1 | rto=0.200
+2026-12-26 01:18:27,219 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=132 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:27,220 | TASK_DONE | worker=4 | task=132 | found=1 | nonce=660142 | compute_ms=0.138 | idle_ms=150.936 | total_compute_ms=57.547 | total_idle_ms=4973.145
+2026-12-26 01:18:27,220 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=132 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:27,370 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=132 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:27,370 | ACKED | task=132 | tries=1 | rto=0.200
+2026-12-26 01:18:27,370 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=136 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:27,371 | TASK_DONE | worker=4 | task=136 | found=1 | nonce=680592 | compute_ms=0.253 | idle_ms=150.730 | total_compute_ms=57.801 | total_idle_ms=5123.875
+2026-12-26 01:18:27,371 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=136 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:27,393 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:27,521 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=136 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:27,521 | ACKED | task=136 | tries=1 | rto=0.200
+2026-12-26 01:18:27,521 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=140 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:27,525 | TASK_DONE | worker=4 | task=140 | found=0 | nonce=0 | compute_ms=3.909 | idle_ms=150.661 | total_compute_ms=61.709 | total_idle_ms=5274.536
+2026-12-26 01:18:27,525 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=140 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:27,593 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:27,676 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=140 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:27,676 | ACKED | task=140 | tries=1 | rto=0.200
+2026-12-26 01:18:27,676 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=145 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:27,679 | TASK_DONE | worker=4 | task=145 | found=0 | nonce=0 | compute_ms=2.845 | idle_ms=150.843 | total_compute_ms=64.555 | total_idle_ms=5425.379
+2026-12-26 01:18:27,679 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=145 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:27,794 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:27,830 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=145 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:27,830 | ACKED | task=145 | tries=1 | rto=0.200
+2026-12-26 01:18:27,830 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=149 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:27,833 | TASK_DONE | worker=4 | task=149 | found=1 | nonce=749157 | compute_ms=3.233 | idle_ms=150.688 | total_compute_ms=67.787 | total_idle_ms=5576.067
+2026-12-26 01:18:27,833 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=149 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:27,984 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=149 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:27,984 | ACKED | task=149 | tries=1 | rto=0.200
+2026-12-26 01:18:27,984 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=153 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:27,987 | TASK_DONE | worker=4 | task=153 | found=1 | nonce=769174 | compute_ms=3.322 | idle_ms=150.668 | total_compute_ms=71.109 | total_idle_ms=5726.735
+2026-12-26 01:18:27,988 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=153 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:27,994 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:28,138 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=153 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:28,138 | ACKED | task=153 | tries=1 | rto=0.200
+2026-12-26 01:18:28,138 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=158 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:28,139 | TASK_DONE | worker=4 | task=158 | found=1 | nonce=791629 | compute_ms=1.150 | idle_ms=150.590 | total_compute_ms=72.259 | total_idle_ms=5877.324
+2026-12-26 01:18:28,139 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=158 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:28,195 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:28,290 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=158 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:28,290 | ACKED | task=158 | tries=1 | rto=0.200
+2026-12-26 01:18:28,290 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=161 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:28,290 | TASK_DONE | worker=4 | task=161 | found=1 | nonce=805168 | compute_ms=0.078 | idle_ms=150.448 | total_compute_ms=72.337 | total_idle_ms=6027.773
+2026-12-26 01:18:28,290 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=161 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:28,395 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:28,441 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=161 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:28,441 | ACKED | task=161 | tries=1 | rto=0.200
+2026-12-26 01:18:28,441 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=165 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:28,444 | TASK_DONE | worker=4 | task=165 | found=1 | nonce=828663 | compute_ms=3.057 | idle_ms=150.732 | total_compute_ms=75.394 | total_idle_ms=6178.505
+2026-12-26 01:18:28,444 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=165 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:28,595 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=165 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:28,595 | ACKED | task=165 | tries=1 | rto=0.200
+2026-12-26 01:18:28,595 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=169 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:28,597 | TASK_DONE | worker=4 | task=169 | found=0 | nonce=0 | compute_ms=2.594 | idle_ms=150.655 | total_compute_ms=77.988 | total_idle_ms=6329.160
+2026-12-26 01:18:28,598 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:28,598 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=169 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:28,748 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=169 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:28,748 | ACKED | task=169 | tries=1 | rto=0.200
+2026-12-26 01:18:28,748 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=175 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:28,748 | TASK_DONE | worker=4 | task=175 | found=1 | nonce=875387 | compute_ms=0.217 | idle_ms=150.171 | total_compute_ms=78.205 | total_idle_ms=6479.331
+2026-12-26 01:18:28,748 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=175 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:28,798 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:28,899 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=175 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:28,899 | ACKED | task=175 | tries=1 | rto=0.200
+2026-12-26 01:18:28,899 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=178 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:28,902 | TASK_DONE | worker=4 | task=178 | found=1 | nonce=894271 | compute_ms=3.223 | idle_ms=150.524 | total_compute_ms=81.428 | total_idle_ms=6629.854
+2026-12-26 01:18:28,902 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=178 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:28,998 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:29,053 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=178 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:29,053 | ACKED | task=178 | tries=1 | rto=0.200
+2026-12-26 01:18:29,053 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=183 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:29,055 | TASK_DONE | worker=4 | task=183 | found=0 | nonce=0 | compute_ms=2.096 | idle_ms=150.498 | total_compute_ms=83.524 | total_idle_ms=6780.353
+2026-12-26 01:18:29,055 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=183 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:29,199 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:29,205 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=183 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:29,206 | ACKED | task=183 | tries=1 | rto=0.200
+2026-12-26 01:18:29,206 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=187 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:29,207 | TASK_DONE | worker=4 | task=187 | found=1 | nonce=937111 | compute_ms=1.502 | idle_ms=150.670 | total_compute_ms=85.026 | total_idle_ms=6931.023
+2026-12-26 01:18:29,207 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=187 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:29,358 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=187 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:29,358 | ACKED | task=187 | tries=1 | rto=0.200
+2026-12-26 01:18:29,358 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=189 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:29,358 | TASK_DONE | worker=4 | task=189 | found=1 | nonce=946285 | compute_ms=0.529 | idle_ms=150.302 | total_compute_ms=85.555 | total_idle_ms=7081.325
+2026-12-26 01:18:29,358 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=189 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:29,399 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:29,509 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=189 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:29,509 | ACKED | task=189 | tries=1 | rto=0.200
+2026-12-26 01:18:29,509 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=193 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:29,511 | TASK_DONE | worker=4 | task=193 | found=1 | nonce=967500 | compute_ms=2.085 | idle_ms=150.554 | total_compute_ms=87.640 | total_idle_ms=7231.879
+2026-12-26 01:18:29,511 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=193 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:29,599 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:29,662 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=193 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:29,662 | ACKED | task=193 | tries=1 | rto=0.200
+2026-12-26 01:18:29,662 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=197 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:29,666 | TASK_DONE | worker=4 | task=197 | found=0 | nonce=0 | compute_ms=3.687 | idle_ms=150.851 | total_compute_ms=91.327 | total_idle_ms=7382.729
+2026-12-26 01:18:29,666 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=197 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:29,800 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:29,816 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=197 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:29,817 | ACKED | task=197 | tries=1 | rto=0.200
+2026-12-26 01:18:29,817 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=202 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:29,818 | TASK_DONE | worker=4 | task=202 | found=1 | nonce=1012112 | compute_ms=1.027 | idle_ms=150.730 | total_compute_ms=92.354 | total_idle_ms=7533.460
+2026-12-26 01:18:29,818 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=202 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:29,969 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=202 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:29,969 | ACKED | task=202 | tries=1 | rto=0.200
+2026-12-26 01:18:29,969 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=207 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:29,973 | TASK_DONE | worker=4 | task=207 | found=0 | nonce=0 | compute_ms=3.799 | idle_ms=151.483 | total_compute_ms=96.153 | total_idle_ms=7684.942
+2026-12-26 01:18:29,973 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=207 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:30,000 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:30,124 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=207 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:30,124 | ACKED | task=207 | tries=1 | rto=0.200
+2026-12-26 01:18:30,124 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=211 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:30,126 | TASK_DONE | worker=4 | task=211 | found=0 | nonce=0 | compute_ms=2.003 | idle_ms=150.527 | total_compute_ms=98.156 | total_idle_ms=7835.469
+2026-12-26 01:18:30,126 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=211 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:30,201 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:30,276 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=211 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:30,276 | ACKED | task=211 | tries=1 | rto=0.200
+2026-12-26 01:18:30,276 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=215 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:30,277 | TASK_DONE | worker=4 | task=215 | found=1 | nonce=1076025 | compute_ms=0.406 | idle_ms=150.403 | total_compute_ms=98.561 | total_idle_ms=7985.872
+2026-12-26 01:18:30,277 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=215 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:30,401 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:30,427 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=215 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:30,427 | ACKED | task=215 | tries=1 | rto=0.200
+2026-12-26 01:18:30,427 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=218 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:30,430 | TASK_DONE | worker=4 | task=218 | found=0 | nonce=0 | compute_ms=2.438 | idle_ms=150.535 | total_compute_ms=100.999 | total_idle_ms=8136.407
+2026-12-26 01:18:30,430 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=218 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:30,580 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=218 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:30,581 | ACKED | task=218 | tries=1 | rto=0.200
+2026-12-26 01:18:30,581 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=222 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:30,584 | TASK_DONE | worker=4 | task=222 | found=0 | nonce=0 | compute_ms=3.018 | idle_ms=150.724 | total_compute_ms=104.017 | total_idle_ms=8287.130
+2026-12-26 01:18:30,584 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=222 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:30,601 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:30,734 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=222 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:30,734 | ACKED | task=222 | tries=1 | rto=0.200
+2026-12-26 01:18:30,734 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=227 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:30,734 | TASK_DONE | worker=4 | task=227 | found=1 | nonce=1135127 | compute_ms=0.059 | idle_ms=150.365 | total_compute_ms=104.077 | total_idle_ms=8437.495
+2026-12-26 01:18:30,734 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=227 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:30,802 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:30,885 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=227 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:30,886 | ACKED | task=227 | tries=1 | rto=0.200
+2026-12-26 01:18:30,886 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=231 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:30,886 | TASK_DONE | worker=4 | task=231 | found=1 | nonce=1155330 | compute_ms=0.275 | idle_ms=151.391 | total_compute_ms=104.352 | total_idle_ms=8588.885
+2026-12-26 01:18:30,886 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=231 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:31,002 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:31,037 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=231 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:31,037 | ACKED | task=231 | tries=1 | rto=0.200
+2026-12-26 01:18:31,037 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=233 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:31,037 | TASK_DONE | worker=4 | task=233 | found=1 | nonce=1165201 | compute_ms=0.146 | idle_ms=150.755 | total_compute_ms=104.498 | total_idle_ms=8739.640
+2026-12-26 01:18:31,037 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=233 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:31,188 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=233 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:31,188 | ACKED | task=233 | tries=1 | rto=0.200
+2026-12-26 01:18:31,188 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=237 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:31,190 | TASK_DONE | worker=4 | task=237 | found=1 | nonce=1188608 | compute_ms=1.797 | idle_ms=150.546 | total_compute_ms=106.294 | total_idle_ms=8890.187
+2026-12-26 01:18:31,190 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=237 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:31,202 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:31,340 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=237 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:31,340 | ACKED | task=237 | tries=1 | rto=0.200
+2026-12-26 01:18:31,340 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=241 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:31,341 | TASK_DONE | worker=4 | task=241 | found=1 | nonce=1205863 | compute_ms=0.635 | idle_ms=150.675 | total_compute_ms=106.929 | total_idle_ms=9040.862
+2026-12-26 01:18:31,341 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=241 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:31,403 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:31,492 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=241 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:31,492 | ACKED | task=241 | tries=1 | rto=0.200
+2026-12-26 01:18:31,492 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=245 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:31,494 | TASK_DONE | worker=4 | task=245 | found=0 | nonce=0 | compute_ms=2.275 | idle_ms=150.962 | total_compute_ms=109.204 | total_idle_ms=9191.824
+2026-12-26 01:18:31,494 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=245 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:31,603 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:31,645 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=245 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:31,645 | ACKED | task=245 | tries=1 | rto=0.200
+2026-12-26 01:18:31,645 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=249 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:31,646 | TASK_DONE | worker=4 | task=249 | found=1 | nonce=1246062 | compute_ms=0.857 | idle_ms=150.586 | total_compute_ms=110.061 | total_idle_ms=9342.411
+2026-12-26 01:18:31,646 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=249 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:31,797 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=249 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:31,797 | ACKED | task=249 | tries=1 | rto=0.200
+2026-12-26 01:18:31,797 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=252 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:31,801 | TASK_DONE | worker=4 | task=252 | found=0 | nonce=0 | compute_ms=3.861 | idle_ms=150.891 | total_compute_ms=113.922 | total_idle_ms=9493.301
+2026-12-26 01:18:31,801 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=252 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:31,803 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:31,951 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=252 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:31,952 | ACKED | task=252 | tries=1 | rto=0.200
+2026-12-26 01:18:31,952 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=257 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:31,955 | TASK_DONE | worker=4 | task=257 | found=0 | nonce=0 | compute_ms=2.970 | idle_ms=150.618 | total_compute_ms=116.892 | total_idle_ms=9643.920
+2026-12-26 01:18:31,955 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=257 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:32,004 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:32,105 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=257 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:32,105 | ACKED | task=257 | tries=1 | rto=0.200
+2026-12-26 01:18:32,105 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=263 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:32,106 | TASK_DONE | worker=4 | task=263 | found=1 | nonce=1315580 | compute_ms=0.485 | idle_ms=150.604 | total_compute_ms=117.377 | total_idle_ms=9794.523
+2026-12-26 01:18:32,106 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=263 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:32,204 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:32,256 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=263 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:32,257 | ACKED | task=263 | tries=1 | rto=0.200
+2026-12-26 01:18:32,257 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=265 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:32,257 | TASK_DONE | worker=4 | task=265 | found=1 | nonce=1325278 | compute_ms=0.188 | idle_ms=150.594 | total_compute_ms=117.565 | total_idle_ms=9945.118
+2026-12-26 01:18:32,257 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=265 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:32,405 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:32,407 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=265 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:32,407 | ACKED | task=265 | tries=1 | rto=0.200
+2026-12-26 01:18:32,407 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=269 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:32,409 | TASK_DONE | worker=4 | task=269 | found=1 | nonce=1349016 | compute_ms=2.011 | idle_ms=150.409 | total_compute_ms=119.576 | total_idle_ms=10095.526
+2026-12-26 01:18:32,410 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=269 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:32,560 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=269 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:32,560 | ACKED | task=269 | tries=1 | rto=0.200
+2026-12-26 01:18:32,560 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=273 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:32,562 | TASK_DONE | worker=4 | task=273 | found=1 | nonce=1367763 | compute_ms=1.685 | idle_ms=150.676 | total_compute_ms=121.262 | total_idle_ms=10246.202
+2026-12-26 01:18:32,562 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=273 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:32,605 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:32,712 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=273 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:32,713 | ACKED | task=273 | tries=1 | rto=0.200
+2026-12-26 01:18:32,713 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=277 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:32,716 | TASK_DONE | worker=4 | task=277 | found=0 | nonce=0 | compute_ms=3.655 | idle_ms=150.535 | total_compute_ms=124.916 | total_idle_ms=10396.737
+2026-12-26 01:18:32,717 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=277 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:32,806 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:32,867 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=277 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:32,867 | ACKED | task=277 | tries=1 | rto=0.200
+2026-12-26 01:18:32,867 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=281 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:32,867 | TASK_DONE | worker=4 | task=281 | found=1 | nonce=1405404 | compute_ms=0.347 | idle_ms=150.551 | total_compute_ms=125.263 | total_idle_ms=10547.288
+2026-12-26 01:18:32,868 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=281 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:33,006 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:33,018 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=281 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:33,018 | ACKED | task=281 | tries=1 | rto=0.200
+2026-12-26 01:18:33,018 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=284 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:33,021 | TASK_DONE | worker=4 | task=284 | found=0 | nonce=0 | compute_ms=3.020 | idle_ms=150.837 | total_compute_ms=128.283 | total_idle_ms=10698.125
+2026-12-26 01:18:33,022 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=284 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:33,172 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=284 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:33,172 | ACKED | task=284 | tries=1 | rto=0.200
+2026-12-26 01:18:33,172 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=290 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:33,175 | TASK_DONE | worker=4 | task=290 | found=0 | nonce=0 | compute_ms=2.971 | idle_ms=150.712 | total_compute_ms=131.254 | total_idle_ms=10848.837
+2026-12-26 01:18:33,175 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=290 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:33,206 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:33,328 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=290 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:33,328 | ACKED | task=290 | tries=1 | rto=0.200
+2026-12-26 01:18:33,328 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=295 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:33,331 | TASK_DONE | worker=4 | task=295 | found=1 | nonce=1479021 | compute_ms=2.176 | idle_ms=153.138 | total_compute_ms=133.430 | total_idle_ms=11001.975
+2026-12-26 01:18:33,331 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=295 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:33,407 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:33,481 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=295 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:33,481 | ACKED | task=295 | tries=1 | rto=0.200
+2026-12-26 01:18:33,482 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=299 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:33,484 | TASK_DONE | worker=4 | task=299 | found=0 | nonce=0 | compute_ms=2.642 | idle_ms=150.771 | total_compute_ms=136.072 | total_idle_ms=11152.746
+2026-12-26 01:18:33,484 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=299 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:33,607 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:33,635 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=299 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:33,635 | ACKED | task=299 | tries=1 | rto=0.200
+2026-12-26 01:18:33,635 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=303 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:33,639 | TASK_DONE | worker=4 | task=303 | found=0 | nonce=0 | compute_ms=3.381 | idle_ms=151.069 | total_compute_ms=139.452 | total_idle_ms=11303.815
+2026-12-26 01:18:33,639 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=303 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:33,790 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=303 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:33,791 | ACKED | task=303 | tries=1 | rto=0.200
+2026-12-26 01:18:33,791 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=307 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:33,794 | TASK_DONE | worker=4 | task=307 | found=0 | nonce=0 | compute_ms=2.123 | idle_ms=152.555 | total_compute_ms=141.576 | total_idle_ms=11456.370
+2026-12-26 01:18:33,794 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=307 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:33,807 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:33,944 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=307 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:33,944 | ACKED | task=307 | tries=1 | rto=0.200
+2026-12-26 01:18:33,944 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=311 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:33,946 | TASK_DONE | worker=4 | task=311 | found=1 | nonce=1558716 | compute_ms=2.270 | idle_ms=150.498 | total_compute_ms=143.846 | total_idle_ms=11606.868
+2026-12-26 01:18:33,947 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=311 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:34,008 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:34,098 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=311 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:34,098 | ACKED | task=311 | tries=1 | rto=0.200
+2026-12-26 01:18:34,098 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=315 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:34,100 | TASK_DONE | worker=4 | task=315 | found=0 | nonce=0 | compute_ms=2.099 | idle_ms=151.463 | total_compute_ms=145.944 | total_idle_ms=11758.331
+2026-12-26 01:18:34,100 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=315 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:34,208 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:34,251 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=315 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:34,251 | ACKED | task=315 | tries=1 | rto=0.200
+2026-12-26 01:18:34,251 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=319 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:34,252 | TASK_DONE | worker=4 | task=319 | found=1 | nonce=1598457 | compute_ms=1.326 | idle_ms=150.479 | total_compute_ms=147.270 | total_idle_ms=11908.810
+2026-12-26 01:18:34,252 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=319 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:34,402 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=319 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:34,403 | ACKED | task=319 | tries=1 | rto=0.200
+2026-12-26 01:18:34,403 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=323 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:34,403 | TASK_DONE | worker=4 | task=323 | found=1 | nonce=1616386 | compute_ms=0.695 | idle_ms=150.411 | total_compute_ms=147.965 | total_idle_ms=12059.221
+2026-12-26 01:18:34,403 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=323 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:34,408 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:34,554 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=323 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:34,554 | ACKED | task=323 | tries=1 | rto=0.200
+2026-12-26 01:18:34,554 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=326 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:34,556 | TASK_DONE | worker=4 | task=326 | found=1 | nonce=1634231 | compute_ms=1.736 | idle_ms=150.505 | total_compute_ms=149.700 | total_idle_ms=12209.726
+2026-12-26 01:18:34,556 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=326 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:34,609 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:34,706 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=326 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:34,706 | ACKED | task=326 | tries=1 | rto=0.200
+2026-12-26 01:18:34,706 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=330 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:34,708 | TASK_DONE | worker=4 | task=330 | found=1 | nonce=1653172 | compute_ms=1.256 | idle_ms=150.617 | total_compute_ms=150.957 | total_idle_ms=12360.343
+2026-12-26 01:18:34,708 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=330 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:34,809 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:34,858 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=330 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:34,858 | ACKED | task=330 | tries=1 | rto=0.200
+2026-12-26 01:18:34,858 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=334 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:34,860 | TASK_DONE | worker=4 | task=334 | found=0 | nonce=0 | compute_ms=2.001 | idle_ms=150.359 | total_compute_ms=152.958 | total_idle_ms=12510.702
+2026-12-26 01:18:34,860 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=334 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:35,009 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:35,011 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=334 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:35,011 | ACKED | task=334 | tries=1 | rto=0.200
+2026-12-26 01:18:35,011 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=338 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:35,011 | TASK_DONE | worker=4 | task=338 | found=1 | nonce=1692122 | compute_ms=0.848 | idle_ms=150.295 | total_compute_ms=153.806 | total_idle_ms=12660.997
+2026-12-26 01:18:35,012 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=338 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:35,162 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=338 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:35,162 | ACKED | task=338 | tries=1 | rto=0.200
+2026-12-26 01:18:35,162 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=342 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:35,164 | TASK_DONE | worker=4 | task=342 | found=1 | nonce=1712477 | compute_ms=1.733 | idle_ms=150.602 | total_compute_ms=155.540 | total_idle_ms=12811.599
+2026-12-26 01:18:35,164 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=342 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:35,210 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:35,315 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=342 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:35,315 | ACKED | task=342 | tries=1 | rto=0.200
+2026-12-26 01:18:35,315 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=346 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:35,316 | TASK_DONE | worker=4 | task=346 | found=1 | nonce=1731660 | compute_ms=1.442 | idle_ms=150.658 | total_compute_ms=156.981 | total_idle_ms=12962.257
+2026-12-26 01:18:35,316 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=346 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:35,410 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:35,467 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=346 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:35,467 | ACKED | task=346 | tries=1 | rto=0.200
+2026-12-26 01:18:35,467 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=349 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:35,472 | TASK_DONE | worker=4 | task=349 | found=0 | nonce=0 | compute_ms=4.667 | idle_ms=150.637 | total_compute_ms=161.648 | total_idle_ms=13112.894
+2026-12-26 01:18:35,472 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=349 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:35,611 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:35,622 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=349 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:35,622 | ACKED | task=349 | tries=1 | rto=0.200
+2026-12-26 01:18:35,622 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=354 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:35,623 | TASK_DONE | worker=4 | task=354 | found=1 | nonce=1770783 | compute_ms=0.307 | idle_ms=150.453 | total_compute_ms=161.955 | total_idle_ms=13263.347
+2026-12-26 01:18:35,623 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=354 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:35,773 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=354 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:35,774 | ACKED | task=354 | tries=1 | rto=0.200
+2026-12-26 01:18:35,774 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=358 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:35,777 | TASK_DONE | worker=4 | task=358 | found=0 | nonce=0 | compute_ms=3.808 | idle_ms=150.765 | total_compute_ms=165.763 | total_idle_ms=13414.111
+2026-12-26 01:18:35,778 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=358 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:35,811 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:35,928 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=358 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:35,928 | ACKED | task=358 | tries=1 | rto=0.200
+2026-12-26 01:18:35,928 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=363 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:35,930 | TASK_DONE | worker=4 | task=363 | found=0 | nonce=0 | compute_ms=2.034 | idle_ms=150.481 | total_compute_ms=167.797 | total_idle_ms=13564.592
+2026-12-26 01:18:35,930 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=363 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:36,011 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:36,081 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=363 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:36,081 | ACKED | task=363 | tries=1 | rto=0.200
+2026-12-26 01:18:36,081 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=367 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:36,083 | TASK_DONE | worker=4 | task=367 | found=1 | nonce=1839406 | compute_ms=2.388 | idle_ms=150.511 | total_compute_ms=170.186 | total_idle_ms=13715.103
+2026-12-26 01:18:36,083 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=367 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:36,212 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:36,234 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=367 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:36,234 | ACKED | task=367 | tries=1 | rto=0.200
+2026-12-26 01:18:36,234 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=371 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:36,236 | TASK_DONE | worker=4 | task=371 | found=1 | nonce=1859719 | compute_ms=2.167 | idle_ms=150.994 | total_compute_ms=172.353 | total_idle_ms=13866.097
+2026-12-26 01:18:36,237 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=371 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:36,387 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=371 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:36,387 | ACKED | task=371 | tries=1 | rto=0.200
+2026-12-26 01:18:36,387 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=375 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:36,388 | TASK_DONE | worker=4 | task=375 | found=1 | nonce=1877386 | compute_ms=0.965 | idle_ms=150.417 | total_compute_ms=173.318 | total_idle_ms=14016.515
+2026-12-26 01:18:36,388 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=375 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:36,413 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:36,538 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=375 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:36,539 | ACKED | task=375 | tries=1 | rto=0.200
+2026-12-26 01:18:36,539 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=379 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:36,539 | TASK_DONE | worker=4 | task=379 | found=1 | nonce=1895865 | compute_ms=0.680 | idle_ms=150.637 | total_compute_ms=173.997 | total_idle_ms=14167.152
+2026-12-26 01:18:36,539 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=379 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:36,613 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:36,690 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=379 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:36,690 | ACKED | task=379 | tries=1 | rto=0.200
+2026-12-26 01:18:36,690 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=383 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:36,693 | TASK_DONE | worker=4 | task=383 | found=0 | nonce=0 | compute_ms=2.904 | idle_ms=150.891 | total_compute_ms=176.901 | total_idle_ms=14318.043
+2026-12-26 01:18:36,693 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=383 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:36,813 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:36,844 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=383 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:36,844 | ACKED | task=383 | tries=1 | rto=0.200
+2026-12-26 01:18:36,844 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=387 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:36,847 | TASK_DONE | worker=4 | task=387 | found=0 | nonce=0 | compute_ms=2.897 | idle_ms=150.569 | total_compute_ms=179.799 | total_idle_ms=14468.612
+2026-12-26 01:18:36,847 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=387 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:36,997 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=387 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:36,998 | ACKED | task=387 | tries=1 | rto=0.200
+2026-12-26 01:18:36,998 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=391 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:37,000 | TASK_DONE | worker=4 | task=391 | found=0 | nonce=0 | compute_ms=2.272 | idle_ms=150.576 | total_compute_ms=182.070 | total_idle_ms=14619.188
+2026-12-26 01:18:37,000 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=391 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:37,014 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:37,150 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=391 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:37,150 | ACKED | task=391 | tries=1 | rto=0.200
+2026-12-26 01:18:37,151 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=395 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:37,152 | TASK_DONE | worker=4 | task=395 | found=1 | nonce=1977889 | compute_ms=1.229 | idle_ms=150.548 | total_compute_ms=183.299 | total_idle_ms=14769.735
+2026-12-26 01:18:37,152 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=395 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:37,214 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:37,302 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=395 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:37,303 | ACKED | task=395 | tries=1 | rto=0.200
+2026-12-26 01:18:37,303 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=399 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:37,305 | TASK_DONE | worker=4 | task=399 | found=1 | nonce=1998212 | compute_ms=2.234 | idle_ms=150.798 | total_compute_ms=185.533 | total_idle_ms=14920.533
+2026-12-26 01:18:37,305 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=399 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:37,414 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:37,455 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=399 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:37,455 | ACKED | task=399 | tries=1 | rto=0.200
+2026-12-26 01:18:37,456 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=403 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:37,456 | TASK_DONE | worker=4 | task=403 | found=1 | nonce=2015174 | compute_ms=0.101 | idle_ms=150.440 | total_compute_ms=185.634 | total_idle_ms=15070.974
+2026-12-26 01:18:37,456 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=403 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:37,607 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=403 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:37,607 | ACKED | task=403 | tries=1 | rto=0.200
+2026-12-26 01:18:37,607 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=407 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:37,608 | TASK_DONE | worker=4 | task=407 | found=1 | nonce=2035300 | compute_ms=0.455 | idle_ms=151.327 | total_compute_ms=186.088 | total_idle_ms=15222.300
+2026-12-26 01:18:37,608 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=407 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:37,615 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:37,758 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=407 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:37,759 | ACKED | task=407 | tries=1 | rto=0.200
+2026-12-26 01:18:37,759 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=408 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:37,760 | TASK_DONE | worker=4 | task=408 | found=1 | nonce=2041213 | compute_ms=0.999 | idle_ms=150.829 | total_compute_ms=187.087 | total_idle_ms=15373.129
+2026-12-26 01:18:37,760 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=408 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:37,815 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:37,911 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=408 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:37,911 | ACKED | task=408 | tries=1 | rto=0.200
+2026-12-26 01:18:37,911 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=412 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:37,915 | TASK_DONE | worker=4 | task=412 | found=1 | nonce=2064875 | compute_ms=3.924 | idle_ms=150.960 | total_compute_ms=191.012 | total_idle_ms=15524.089
+2026-12-26 01:18:37,915 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=412 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:38,016 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:38,065 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=412 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:38,065 | ACKED | task=412 | tries=1 | rto=0.200
+2026-12-26 01:18:38,066 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=418 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:38,068 | TASK_DONE | worker=4 | task=418 | found=1 | nonce=2093499 | compute_ms=2.748 | idle_ms=150.532 | total_compute_ms=193.760 | total_idle_ms=15674.621
+2026-12-26 01:18:38,068 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=418 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:38,216 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:38,219 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=418 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:38,219 | ACKED | task=418 | tries=1 | rto=0.200
+2026-12-26 01:18:38,219 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=421 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:38,222 | TASK_DONE | worker=4 | task=421 | found=0 | nonce=0 | compute_ms=3.032 | idle_ms=150.790 | total_compute_ms=196.791 | total_idle_ms=15825.411
+2026-12-26 01:18:38,222 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=421 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:38,373 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=421 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:38,373 | ACKED | task=421 | tries=1 | rto=0.200
+2026-12-26 01:18:38,373 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=426 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:38,375 | TASK_DONE | worker=4 | task=426 | found=1 | nonce=2132071 | compute_ms=1.663 | idle_ms=150.499 | total_compute_ms=198.454 | total_idle_ms=15975.910
+2026-12-26 01:18:38,375 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=426 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:38,417 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:38,525 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=426 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:38,526 | ACKED | task=426 | tries=1 | rto=0.200
+2026-12-26 01:18:38,526 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=428 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:38,526 | TASK_DONE | worker=4 | task=428 | found=1 | nonce=2141353 | compute_ms=0.638 | idle_ms=150.930 | total_compute_ms=199.093 | total_idle_ms=16126.840
+2026-12-26 01:18:38,526 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=428 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:38,617 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:38,677 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=428 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:38,677 | ACKED | task=428 | tries=1 | rto=0.200
+2026-12-26 01:18:38,677 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=433 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:38,681 | TASK_DONE | worker=4 | task=433 | found=0 | nonce=0 | compute_ms=3.681 | idle_ms=150.569 | total_compute_ms=202.774 | total_idle_ms=16277.409
+2026-12-26 01:18:38,681 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=433 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:38,818 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:38,831 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=433 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:38,831 | ACKED | task=433 | tries=1 | rto=0.200
+2026-12-26 01:18:38,831 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=437 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:38,834 | TASK_DONE | worker=4 | task=437 | found=1 | nonce=2188473 | compute_ms=2.881 | idle_ms=150.566 | total_compute_ms=205.654 | total_idle_ms=16427.975
+2026-12-26 01:18:38,834 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=437 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:38,985 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=437 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:38,985 | ACKED | task=437 | tries=1 | rto=0.200
+2026-12-26 01:18:38,985 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=441 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:38,988 | TASK_DONE | worker=4 | task=441 | found=0 | nonce=0 | compute_ms=3.346 | idle_ms=150.640 | total_compute_ms=209.000 | total_idle_ms=16578.615
+2026-12-26 01:18:38,989 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=441 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:39,021 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:39,139 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=441 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:39,139 | ACKED | task=441 | tries=1 | rto=0.200
+2026-12-26 01:18:39,139 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=446 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:39,143 | TASK_DONE | worker=4 | task=446 | found=0 | nonce=0 | compute_ms=3.714 | idle_ms=150.930 | total_compute_ms=212.714 | total_idle_ms=16729.544
+2026-12-26 01:18:39,143 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=446 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:39,221 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:39,294 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=446 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:39,294 | ACKED | task=446 | tries=1 | rto=0.200
+2026-12-26 01:18:39,294 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=451 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:39,295 | TASK_DONE | worker=4 | task=451 | found=1 | nonce=2257513 | compute_ms=1.028 | idle_ms=150.334 | total_compute_ms=213.743 | total_idle_ms=16879.878
+2026-12-26 01:18:39,295 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=451 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:39,422 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:39,445 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=451 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:39,445 | ACKED | task=451 | tries=1 | rto=0.200
+2026-12-26 01:18:39,445 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=455 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:39,447 | TASK_DONE | worker=4 | task=455 | found=1 | nonce=2276855 | compute_ms=1.151 | idle_ms=150.550 | total_compute_ms=214.893 | total_idle_ms=17030.428
+2026-12-26 01:18:39,447 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=455 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:39,597 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=455 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:39,597 | ACKED | task=455 | tries=1 | rto=0.200
+2026-12-26 01:18:39,597 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=457 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:39,598 | TASK_DONE | worker=4 | task=457 | found=1 | nonce=2286150 | compute_ms=0.465 | idle_ms=150.452 | total_compute_ms=215.358 | total_idle_ms=17180.880
+2026-12-26 01:18:39,598 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=457 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:39,622 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:39,748 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=457 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:39,748 | ACKED | task=457 | tries=1 | rto=0.200
+2026-12-26 01:18:39,748 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=461 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:39,749 | TASK_DONE | worker=4 | task=461 | found=1 | nonce=2305280 | compute_ms=0.228 | idle_ms=150.696 | total_compute_ms=215.586 | total_idle_ms=17331.575
+2026-12-26 01:18:39,749 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=461 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:39,822 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:39,899 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=461 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:39,899 | ACKED | task=461 | tries=1 | rto=0.200
+2026-12-26 01:18:39,900 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=464 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:39,900 | TASK_DONE | worker=4 | task=464 | found=1 | nonce=2320573 | compute_ms=0.483 | idle_ms=150.772 | total_compute_ms=216.069 | total_idle_ms=17482.347
+2026-12-26 01:18:39,900 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=464 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:40,023 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:40,051 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=464 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:40,051 | ACKED | task=464 | tries=1 | rto=0.200
+2026-12-26 01:18:40,051 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=468 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:40,055 | TASK_DONE | worker=4 | task=468 | found=0 | nonce=0 | compute_ms=3.854 | idle_ms=150.735 | total_compute_ms=219.923 | total_idle_ms=17633.082
+2026-12-26 01:18:40,055 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=468 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:40,205 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=468 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:40,206 | ACKED | task=468 | tries=1 | rto=0.200
+2026-12-26 01:18:40,206 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=473 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:40,208 | TASK_DONE | worker=4 | task=473 | found=1 | nonce=2366125 | compute_ms=1.833 | idle_ms=151.190 | total_compute_ms=221.756 | total_idle_ms=17784.272
+2026-12-26 01:18:40,208 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=473 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:40,223 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:40,359 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=473 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:40,359 | ACKED | task=473 | tries=1 | rto=0.200
+2026-12-26 01:18:40,359 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=477 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:40,360 | TASK_DONE | worker=4 | task=477 | found=1 | nonce=2386377 | compute_ms=1.256 | idle_ms=150.827 | total_compute_ms=223.012 | total_idle_ms=17935.099
+2026-12-26 01:18:40,361 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=477 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:40,423 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:40,511 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=477 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:40,511 | ACKED | task=477 | tries=1 | rto=0.200
+2026-12-26 01:18:40,511 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=480 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:40,512 | TASK_DONE | worker=4 | task=480 | found=1 | nonce=2401816 | compute_ms=1.010 | idle_ms=150.836 | total_compute_ms=224.021 | total_idle_ms=18085.935
+2026-12-26 01:18:40,513 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=480 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:40,624 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:40,663 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=480 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:40,663 | ACKED | task=480 | tries=1 | rto=0.200
+2026-12-26 01:18:40,663 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=485 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:40,667 | TASK_DONE | worker=4 | task=485 | found=1 | nonce=2429925 | compute_ms=3.661 | idle_ms=150.640 | total_compute_ms=227.682 | total_idle_ms=18236.575
+2026-12-26 01:18:40,667 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=485 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:40,817 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=485 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:40,817 | ACKED | task=485 | tries=1 | rto=0.200
+2026-12-26 01:18:40,817 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=490 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:40,817 | TASK_DONE | worker=4 | task=490 | found=1 | nonce=2450184 | compute_ms=0.110 | idle_ms=150.380 | total_compute_ms=227.792 | total_idle_ms=18386.955
+2026-12-26 01:18:40,818 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=490 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:40,824 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:40,968 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=490 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:40,968 | ACKED | task=490 | tries=1 | rto=0.200
+2026-12-26 01:18:40,968 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=493 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:40,969 | TASK_DONE | worker=4 | task=493 | found=1 | nonce=2465851 | compute_ms=0.738 | idle_ms=150.855 | total_compute_ms=228.529 | total_idle_ms=18537.810
+2026-12-26 01:18:40,969 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=493 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:41,024 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:41,120 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=493 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:41,120 | ACKED | task=493 | tries=1 | rto=0.200
+2026-12-26 01:18:41,120 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=496 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:41,124 | TASK_DONE | worker=4 | task=496 | found=1 | nonce=2484482 | compute_ms=3.467 | idle_ms=151.066 | total_compute_ms=231.996 | total_idle_ms=18688.877
+2026-12-26 01:18:41,124 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=496 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:41,225 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:41,275 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=496 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:41,275 | ACKED | task=496 | tries=1 | rto=0.200
+2026-12-26 01:18:41,275 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=502 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:41,275 | TASK_DONE | worker=4 | task=502 | found=1 | nonce=2510732 | compute_ms=0.298 | idle_ms=150.722 | total_compute_ms=232.294 | total_idle_ms=18839.599
+2026-12-26 01:18:41,275 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=502 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:41,425 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:41,426 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=502 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:41,426 | ACKED | task=502 | tries=1 | rto=0.200
+2026-12-26 01:18:41,426 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=505 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:41,426 | TASK_DONE | worker=4 | task=505 | found=1 | nonce=2525459 | compute_ms=0.323 | idle_ms=150.595 | total_compute_ms=232.617 | total_idle_ms=18990.194
+2026-12-26 01:18:41,426 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=505 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:41,576 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=505 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:41,577 | ACKED | task=505 | tries=1 | rto=0.200
+2026-12-26 01:18:41,577 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=509 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:41,577 | TASK_DONE | worker=4 | task=509 | found=1 | nonce=2546814 | compute_ms=0.750 | idle_ms=150.404 | total_compute_ms=233.367 | total_idle_ms=19140.598
+2026-12-26 01:18:41,577 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=509 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:41,625 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:41,728 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=509 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:41,728 | ACKED | task=509 | tries=1 | rto=0.200
+2026-12-26 01:18:41,728 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=512 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:41,729 | TASK_DONE | worker=4 | task=512 | found=1 | nonce=2561372 | compute_ms=0.779 | idle_ms=150.566 | total_compute_ms=234.147 | total_idle_ms=19291.164
+2026-12-26 01:18:41,729 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=512 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:41,826 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:41,879 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=512 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:41,880 | ACKED | task=512 | tries=1 | rto=0.200
+2026-12-26 01:18:41,880 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=516 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:41,880 | TASK_DONE | worker=4 | task=516 | found=1 | nonce=2580064 | compute_ms=0.076 | idle_ms=150.841 | total_compute_ms=234.223 | total_idle_ms=19442.005
+2026-12-26 01:18:41,880 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=516 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:42,026 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:42,031 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=516 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:42,031 | ACKED | task=516 | tries=1 | rto=0.200
+2026-12-26 01:18:42,031 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=520 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:42,033 | TASK_DONE | worker=4 | task=520 | found=1 | nonce=2602154 | compute_ms=1.648 | idle_ms=150.791 | total_compute_ms=235.871 | total_idle_ms=19592.796
+2026-12-26 01:18:42,033 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=520 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:42,183 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=520 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:42,183 | ACKED | task=520 | tries=1 | rto=0.200
+2026-12-26 01:18:42,183 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=524 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:42,184 | TASK_DONE | worker=4 | task=524 | found=1 | nonce=2621332 | compute_ms=0.576 | idle_ms=150.509 | total_compute_ms=236.447 | total_idle_ms=19743.305
+2026-12-26 01:18:42,184 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=524 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:42,227 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:42,334 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=524 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:42,334 | ACKED | task=524 | tries=1 | rto=0.200
+2026-12-26 01:18:42,335 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=528 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:42,338 | TASK_DONE | worker=4 | task=528 | found=1 | nonce=2643266 | compute_ms=3.295 | idle_ms=150.656 | total_compute_ms=239.742 | total_idle_ms=19893.961
+2026-12-26 01:18:42,338 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=528 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:42,427 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:42,489 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=528 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:42,489 | ACKED | task=528 | tries=1 | rto=0.200
+2026-12-26 01:18:42,489 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=532 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:42,493 | TASK_DONE | worker=4 | task=532 | found=0 | nonce=0 | compute_ms=3.799 | idle_ms=150.667 | total_compute_ms=243.540 | total_idle_ms=20044.628
+2026-12-26 01:18:42,493 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=532 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:42,627 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:42,643 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=532 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:42,643 | ACKED | task=532 | tries=1 | rto=0.200
+2026-12-26 01:18:42,643 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=536 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:42,645 | TASK_DONE | worker=4 | task=536 | found=1 | nonce=2681091 | compute_ms=0.994 | idle_ms=150.711 | total_compute_ms=244.534 | total_idle_ms=20195.340
+2026-12-26 01:18:42,645 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=536 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:42,795 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=536 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:42,796 | ACKED | task=536 | tries=1 | rto=0.200
+2026-12-26 01:18:42,796 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=540 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:42,798 | TASK_DONE | worker=4 | task=540 | found=0 | nonce=0 | compute_ms=2.659 | idle_ms=150.869 | total_compute_ms=247.194 | total_idle_ms=20346.209
+2026-12-26 01:18:42,798 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=540 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:42,828 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:42,949 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=540 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:42,949 | ACKED | task=540 | tries=1 | rto=0.200
+2026-12-26 01:18:42,949 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=544 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:42,953 | TASK_DONE | worker=4 | task=544 | found=0 | nonce=0 | compute_ms=3.653 | idle_ms=150.828 | total_compute_ms=250.846 | total_idle_ms=20497.037
+2026-12-26 01:18:42,953 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=544 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:43,028 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:43,104 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=544 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:43,105 | ACKED | task=544 | tries=1 | rto=0.200
+2026-12-26 01:18:43,105 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=551 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:43,109 | TASK_DONE | worker=4 | task=551 | found=0 | nonce=0 | compute_ms=4.661 | idle_ms=151.689 | total_compute_ms=255.507 | total_idle_ms=20648.726
+2026-12-26 01:18:43,110 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=551 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:43,228 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:43,260 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=551 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:43,260 | ACKED | task=551 | tries=1 | rto=0.200
+2026-12-26 01:18:43,260 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=555 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:43,260 | TASK_DONE | worker=4 | task=555 | found=1 | nonce=2775538 | compute_ms=0.237 | idle_ms=150.356 | total_compute_ms=255.745 | total_idle_ms=20799.082
+2026-12-26 01:18:43,260 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=555 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:43,411 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=555 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:43,411 | ACKED | task=555 | tries=1 | rto=0.200
+2026-12-26 01:18:43,411 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=559 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:43,414 | TASK_DONE | worker=4 | task=559 | found=0 | nonce=0 | compute_ms=2.708 | idle_ms=150.568 | total_compute_ms=258.453 | total_idle_ms=20949.650
+2026-12-26 01:18:43,414 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=559 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:43,429 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:43,564 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=559 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:43,564 | ACKED | task=559 | tries=1 | rto=0.200
+2026-12-26 01:18:43,564 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=563 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:43,565 | TASK_DONE | worker=4 | task=563 | found=1 | nonce=2815629 | compute_ms=0.490 | idle_ms=150.552 | total_compute_ms=258.943 | total_idle_ms=21100.202
+2026-12-26 01:18:43,565 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=563 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:43,629 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:43,715 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=563 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:43,716 | ACKED | task=563 | tries=1 | rto=0.200
+2026-12-26 01:18:43,716 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=565 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:43,718 | TASK_DONE | worker=4 | task=565 | found=1 | nonce=2829834 | compute_ms=2.382 | idle_ms=150.713 | total_compute_ms=261.325 | total_idle_ms=21250.915
+2026-12-26 01:18:43,718 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=565 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:43,829 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:43,868 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=565 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:43,869 | ACKED | task=565 | tries=1 | rto=0.200
+2026-12-26 01:18:43,869 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=570 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:43,871 | TASK_DONE | worker=4 | task=570 | found=1 | nonce=2852203 | compute_ms=1.891 | idle_ms=150.528 | total_compute_ms=263.215 | total_idle_ms=21401.443
+2026-12-26 01:18:43,871 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=570 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:44,021 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=570 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:44,021 | ACKED | task=570 | tries=1 | rto=0.200
+2026-12-26 01:18:44,021 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=574 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:44,024 | TASK_DONE | worker=4 | task=574 | found=0 | nonce=0 | compute_ms=2.477 | idle_ms=150.470 | total_compute_ms=265.692 | total_idle_ms=21551.913
+2026-12-26 01:18:44,024 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=574 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:44,031 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:44,174 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=574 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:44,174 | ACKED | task=574 | tries=1 | rto=0.200
+2026-12-26 01:18:44,174 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=578 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:44,178 | TASK_DONE | worker=4 | task=578 | found=1 | nonce=2894396 | compute_ms=3.338 | idle_ms=150.661 | total_compute_ms=269.030 | total_idle_ms=21702.574
+2026-12-26 01:18:44,178 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=578 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:44,231 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:44,328 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=578 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:44,328 | ACKED | task=578 | tries=1 | rto=0.200
+2026-12-26 01:18:44,328 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=582 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:44,330 | TASK_DONE | worker=4 | task=582 | found=1 | nonce=2914083 | compute_ms=2.009 | idle_ms=150.451 | total_compute_ms=271.039 | total_idle_ms=21853.025
+2026-12-26 01:18:44,330 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=582 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:44,431 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:44,481 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=582 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:44,481 | ACKED | task=582 | tries=1 | rto=0.200
+2026-12-26 01:18:44,481 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=586 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:44,483 | TASK_DONE | worker=4 | task=586 | found=1 | nonce=2933720 | compute_ms=2.316 | idle_ms=150.587 | total_compute_ms=273.355 | total_idle_ms=22003.612
+2026-12-26 01:18:44,483 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=586 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:44,632 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:44,634 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=586 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:44,634 | ACKED | task=586 | tries=1 | rto=0.200
+2026-12-26 01:18:44,634 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=591 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:44,635 | TASK_DONE | worker=4 | task=591 | found=1 | nonce=2956362 | compute_ms=0.749 | idle_ms=150.377 | total_compute_ms=274.105 | total_idle_ms=22153.989
+2026-12-26 01:18:44,635 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=591 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:44,785 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=591 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:44,785 | ACKED | task=591 | tries=1 | rto=0.200
+2026-12-26 01:18:44,785 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=595 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:44,786 | TASK_DONE | worker=4 | task=595 | found=1 | nonce=2976177 | compute_ms=0.517 | idle_ms=150.376 | total_compute_ms=274.621 | total_idle_ms=22304.365
+2026-12-26 01:18:44,786 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=595 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:44,832 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:44,936 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=595 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:44,936 | ACKED | task=595 | tries=1 | rto=0.200
+2026-12-26 01:18:44,936 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=599 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:44,940 | TASK_DONE | worker=4 | task=599 | found=1 | nonce=2999559 | compute_ms=3.412 | idle_ms=150.620 | total_compute_ms=278.033 | total_idle_ms=22454.986
+2026-12-26 01:18:44,940 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=599 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:45,033 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:45,090 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=599 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:45,090 | ACKED | task=599 | tries=1 | rto=0.200
+2026-12-26 01:18:45,091 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=603 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:45,093 | TASK_DONE | worker=4 | task=603 | found=1 | nonce=3018200 | compute_ms=1.973 | idle_ms=150.613 | total_compute_ms=280.006 | total_idle_ms=22605.599
+2026-12-26 01:18:45,093 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=603 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:45,234 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:45,243 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=603 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:45,243 | ACKED | task=603 | tries=1 | rto=0.200
+2026-12-26 01:18:45,243 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=607 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:45,244 | TASK_DONE | worker=4 | task=607 | found=1 | nonce=3036574 | compute_ms=0.637 | idle_ms=150.352 | total_compute_ms=280.644 | total_idle_ms=22755.951
+2026-12-26 01:18:45,244 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=607 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:45,394 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=607 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:45,394 | ACKED | task=607 | tries=1 | rto=0.200
+2026-12-26 01:18:45,394 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=611 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:45,395 | TASK_DONE | worker=4 | task=611 | found=1 | nonce=3056424 | compute_ms=1.037 | idle_ms=150.577 | total_compute_ms=281.680 | total_idle_ms=22906.528
+2026-12-26 01:18:45,396 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=611 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:45,434 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:45,546 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=611 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:45,546 | ACKED | task=611 | tries=1 | rto=0.200
+2026-12-26 01:18:45,546 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=615 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:45,547 | TASK_DONE | worker=4 | task=615 | found=1 | nonce=3076071 | compute_ms=0.692 | idle_ms=150.527 | total_compute_ms=282.372 | total_idle_ms=23057.055
+2026-12-26 01:18:45,547 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=615 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:45,634 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:45,697 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=615 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:45,697 | ACKED | task=615 | tries=1 | rto=0.200
+2026-12-26 01:18:45,697 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=618 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:45,699 | TASK_DONE | worker=4 | task=618 | found=1 | nonce=3092447 | compute_ms=1.228 | idle_ms=150.541 | total_compute_ms=283.600 | total_idle_ms=23207.596
+2026-12-26 01:18:45,699 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=618 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:45,835 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:45,849 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=618 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:45,849 | ACKED | task=618 | tries=1 | rto=0.200
+2026-12-26 01:18:45,849 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=622 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:45,851 | TASK_DONE | worker=4 | task=622 | found=0 | nonce=0 | compute_ms=1.974 | idle_ms=150.418 | total_compute_ms=285.574 | total_idle_ms=23358.014
+2026-12-26 01:18:45,851 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=622 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:46,002 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=622 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:46,002 | ACKED | task=622 | tries=1 | rto=0.200
+2026-12-26 01:18:46,002 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=627 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:46,002 | TASK_DONE | worker=4 | task=627 | found=1 | nonce=3135298 | compute_ms=0.253 | idle_ms=150.536 | total_compute_ms=285.827 | total_idle_ms=23508.550
+2026-12-26 01:18:46,002 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=627 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:46,035 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:46,153 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=627 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:46,153 | ACKED | task=627 | tries=1 | rto=0.200
+2026-12-26 01:18:46,153 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=630 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:46,155 | TASK_DONE | worker=4 | task=630 | found=1 | nonce=3152987 | compute_ms=2.090 | idle_ms=150.847 | total_compute_ms=287.917 | total_idle_ms=23659.397
+2026-12-26 01:18:46,155 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=630 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:46,236 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:46,305 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=630 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:46,306 | ACKED | task=630 | tries=1 | rto=0.200
+2026-12-26 01:18:46,306 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=634 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:46,308 | TASK_DONE | worker=4 | task=634 | found=1 | nonce=3174436 | compute_ms=1.847 | idle_ms=150.349 | total_compute_ms=289.764 | total_idle_ms=23809.746
+2026-12-26 01:18:46,308 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=634 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:46,436 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:46,458 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=634 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:46,458 | ACKED | task=634 | tries=1 | rto=0.200
+2026-12-26 01:18:46,458 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=638 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:46,459 | TASK_DONE | worker=4 | task=638 | found=1 | nonce=3192438 | compute_ms=0.992 | idle_ms=150.342 | total_compute_ms=290.756 | total_idle_ms=23960.088
+2026-12-26 01:18:46,459 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=638 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:46,609 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=638 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:46,610 | ACKED | task=638 | tries=1 | rto=0.200
+2026-12-26 01:18:46,610 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=642 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:46,610 | TASK_DONE | worker=4 | task=642 | found=1 | nonce=3210499 | compute_ms=0.435 | idle_ms=150.665 | total_compute_ms=291.191 | total_idle_ms=24110.754
+2026-12-26 01:18:46,610 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=642 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:46,636 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:46,761 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=642 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:46,761 | ACKED | task=642 | tries=1 | rto=0.200
+2026-12-26 01:18:46,761 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=645 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:46,763 | TASK_DONE | worker=4 | task=645 | found=1 | nonce=3227594 | compute_ms=1.996 | idle_ms=150.814 | total_compute_ms=293.187 | total_idle_ms=24261.567
+2026-12-26 01:18:46,763 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=645 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:46,837 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:46,914 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=645 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:46,914 | ACKED | task=645 | tries=1 | rto=0.200
+2026-12-26 01:18:46,914 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=650 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:46,917 | TASK_DONE | worker=4 | task=650 | found=1 | nonce=3254880 | compute_ms=3.141 | idle_ms=150.662 | total_compute_ms=296.328 | total_idle_ms=24412.230
+2026-12-26 01:18:46,917 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=650 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:47,037 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:47,067 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=650 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:47,068 | ACKED | task=650 | tries=1 | rto=0.200
+2026-12-26 01:18:47,068 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=655 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:47,069 | TASK_DONE | worker=4 | task=655 | found=1 | nonce=3276351 | compute_ms=0.894 | idle_ms=150.356 | total_compute_ms=297.222 | total_idle_ms=24562.585
+2026-12-26 01:18:47,069 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=655 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:47,222 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=655 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:47,222 | ACKED | task=655 | tries=1 | rto=0.200
+2026-12-26 01:18:47,222 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=658 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:47,224 | TASK_DONE | worker=4 | task=658 | found=0 | nonce=0 | compute_ms=2.070 | idle_ms=153.453 | total_compute_ms=299.291 | total_idle_ms=24716.038
+2026-12-26 01:18:47,224 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=658 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:47,237 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:47,376 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=658 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:47,376 | ACKED | task=658 | tries=1 | rto=0.200
+2026-12-26 01:18:47,376 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=663 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:47,377 | TASK_DONE | worker=4 | task=663 | found=1 | nonce=3316003 | compute_ms=0.526 | idle_ms=152.171 | total_compute_ms=299.817 | total_idle_ms=24868.209
+2026-12-26 01:18:47,377 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=663 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:47,438 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:47,527 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=663 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:47,528 | ACKED | task=663 | tries=1 | rto=0.200
+2026-12-26 01:18:47,528 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=667 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:47,529 | TASK_DONE | worker=4 | task=667 | found=1 | nonce=3337361 | compute_ms=1.602 | idle_ms=150.681 | total_compute_ms=301.419 | total_idle_ms=25018.890
+2026-12-26 01:18:47,529 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=667 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:47,638 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:47,680 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=667 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:47,680 | ACKED | task=667 | tries=1 | rto=0.200
+2026-12-26 01:18:47,680 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=669 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:47,681 | TASK_DONE | worker=4 | task=669 | found=1 | nonce=3345755 | compute_ms=0.737 | idle_ms=150.618 | total_compute_ms=302.155 | total_idle_ms=25169.508
+2026-12-26 01:18:47,681 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=669 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:47,832 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=669 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:47,832 | ACKED | task=669 | tries=1 | rto=0.200
+2026-12-26 01:18:47,832 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=673 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:47,834 | TASK_DONE | worker=4 | task=673 | found=1 | nonce=3366604 | compute_ms=1.437 | idle_ms=151.003 | total_compute_ms=303.593 | total_idle_ms=25320.511
+2026-12-26 01:18:47,834 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=673 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:47,838 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:47,984 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=673 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:47,984 | ACKED | task=673 | tries=1 | rto=0.200
+2026-12-26 01:18:47,984 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=677 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:47,986 | TASK_DONE | worker=4 | task=677 | found=1 | nonce=3386338 | compute_ms=1.109 | idle_ms=150.669 | total_compute_ms=304.702 | total_idle_ms=25471.181
+2026-12-26 01:18:47,986 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=677 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:48,039 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:48,136 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=677 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:48,136 | ACKED | task=677 | tries=1 | rto=0.200
+2026-12-26 01:18:48,136 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=681 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:48,138 | TASK_DONE | worker=4 | task=681 | found=0 | nonce=0 | compute_ms=1.949 | idle_ms=150.595 | total_compute_ms=306.651 | total_idle_ms=25621.775
+2026-12-26 01:18:48,138 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=681 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:48,240 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:48,289 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=681 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:48,289 | ACKED | task=681 | tries=1 | rto=0.200
+2026-12-26 01:18:48,289 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=686 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:48,291 | TASK_DONE | worker=4 | task=686 | found=1 | nonce=3434259 | compute_ms=1.692 | idle_ms=150.706 | total_compute_ms=308.343 | total_idle_ms=25772.482
+2026-12-26 01:18:48,291 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=686 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:48,440 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:48,441 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=686 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:48,441 | ACKED | task=686 | tries=1 | rto=0.200
+2026-12-26 01:18:48,441 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=689 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:48,441 | TASK_DONE | worker=4 | task=689 | found=1 | nonce=3445321 | compute_ms=0.137 | idle_ms=150.467 | total_compute_ms=308.480 | total_idle_ms=25922.949
+2026-12-26 01:18:48,441 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=689 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:48,592 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=689 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:48,592 | ACKED | task=689 | tries=1 | rto=0.200
+2026-12-26 01:18:48,592 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=693 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:48,593 | TASK_DONE | worker=4 | task=693 | found=1 | nonce=3466237 | compute_ms=1.079 | idle_ms=150.612 | total_compute_ms=309.559 | total_idle_ms=26073.561
+2026-12-26 01:18:48,593 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=693 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:48,640 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:48,744 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=693 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:48,744 | ACKED | task=693 | tries=1 | rto=0.200
+2026-12-26 01:18:48,744 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=697 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:48,746 | TASK_DONE | worker=4 | task=697 | found=1 | nonce=3488833 | compute_ms=1.838 | idle_ms=150.498 | total_compute_ms=311.397 | total_idle_ms=26224.058
+2026-12-26 01:18:48,746 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=697 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:48,841 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:48,896 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=697 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:48,896 | ACKED | task=697 | tries=1 | rto=0.200
+2026-12-26 01:18:48,896 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=701 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:48,898 | TASK_DONE | worker=4 | task=701 | found=1 | nonce=3506388 | compute_ms=1.167 | idle_ms=150.657 | total_compute_ms=312.564 | total_idle_ms=26374.715
+2026-12-26 01:18:48,898 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=701 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:49,041 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:49,048 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=701 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:49,049 | ACKED | task=701 | tries=1 | rto=0.200
+2026-12-26 01:18:49,049 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=704 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:49,050 | TASK_DONE | worker=4 | task=704 | found=1 | nonce=3521412 | compute_ms=1.269 | idle_ms=150.865 | total_compute_ms=313.832 | total_idle_ms=26525.580
+2026-12-26 01:18:49,050 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=704 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:49,201 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=704 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:49,201 | ACKED | task=704 | tries=1 | rto=0.200
+2026-12-26 01:18:49,201 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=708 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:49,205 | TASK_DONE | worker=4 | task=708 | found=0 | nonce=0 | compute_ms=4.357 | idle_ms=150.788 | total_compute_ms=318.189 | total_idle_ms=26676.368
+2026-12-26 01:18:49,206 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=708 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:49,242 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:49,356 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=708 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:49,356 | ACKED | task=708 | tries=1 | rto=0.200
+2026-12-26 01:18:49,356 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=713 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:49,357 | TASK_DONE | worker=4 | task=713 | found=1 | nonce=3565580 | compute_ms=0.488 | idle_ms=150.964 | total_compute_ms=318.677 | total_idle_ms=26827.332
+2026-12-26 01:18:49,357 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=713 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:49,442 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:49,508 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=713 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:49,508 | ACKED | task=713 | tries=1 | rto=0.200
+2026-12-26 01:18:49,508 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=717 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:49,510 | TASK_DONE | worker=4 | task=717 | found=1 | nonce=3586782 | compute_ms=1.427 | idle_ms=150.857 | total_compute_ms=320.104 | total_idle_ms=26978.190
+2026-12-26 01:18:49,510 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=717 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:49,642 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:49,660 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=717 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:49,660 | ACKED | task=717 | tries=1 | rto=0.200
+2026-12-26 01:18:49,661 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=721 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:49,663 | TASK_DONE | worker=4 | task=721 | found=1 | nonce=3607928 | compute_ms=2.176 | idle_ms=150.959 | total_compute_ms=322.280 | total_idle_ms=27129.149
+2026-12-26 01:18:49,663 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=721 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:49,813 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=721 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:49,814 | ACKED | task=721 | tries=1 | rto=0.200
+2026-12-26 01:18:49,814 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=725 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:49,815 | TASK_DONE | worker=4 | task=725 | found=1 | nonce=3625932 | compute_ms=0.773 | idle_ms=150.759 | total_compute_ms=323.053 | total_idle_ms=27279.908
+2026-12-26 01:18:49,815 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=725 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:49,843 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:49,965 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=725 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:49,966 | ACKED | task=725 | tries=1 | rto=0.200
+2026-12-26 01:18:49,966 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=728 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:49,968 | TASK_DONE | worker=4 | task=728 | found=1 | nonce=3642274 | compute_ms=2.558 | idle_ms=150.973 | total_compute_ms=325.612 | total_idle_ms=27430.881
+2026-12-26 01:18:49,968 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=728 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:50,043 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:50,119 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=728 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:50,119 | ACKED | task=728 | tries=1 | rto=0.200
+2026-12-26 01:18:50,120 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=733 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:50,124 | TASK_DONE | worker=4 | task=733 | found=0 | nonce=0 | compute_ms=3.926 | idle_ms=151.293 | total_compute_ms=329.537 | total_idle_ms=27582.173
+2026-12-26 01:18:50,124 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=733 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:50,243 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:50,274 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=733 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:50,274 | ACKED | task=733 | tries=1 | rto=0.200
+2026-12-26 01:18:50,275 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=737 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:50,280 | TASK_DONE | worker=4 | task=737 | found=0 | nonce=0 | compute_ms=5.614 | idle_ms=150.753 | total_compute_ms=335.151 | total_idle_ms=27732.927
+2026-12-26 01:18:50,280 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=737 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:50,431 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=737 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:50,431 | ACKED | task=737 | tries=1 | rto=0.200
+2026-12-26 01:18:50,431 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=743 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:50,433 | TASK_DONE | worker=4 | task=743 | found=1 | nonce=3719232 | compute_ms=2.172 | idle_ms=150.525 | total_compute_ms=337.323 | total_idle_ms=27883.452
+2026-12-26 01:18:50,433 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=743 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:50,444 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:50,584 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=743 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:50,584 | ACKED | task=743 | tries=1 | rto=0.200
+2026-12-26 01:18:50,584 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=747 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:50,586 | TASK_DONE | worker=4 | task=747 | found=0 | nonce=0 | compute_ms=2.113 | idle_ms=150.526 | total_compute_ms=339.436 | total_idle_ms=28033.978
+2026-12-26 01:18:50,586 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=747 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:50,644 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:50,736 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=747 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:50,736 | ACKED | task=747 | tries=1 | rto=0.200
+2026-12-26 01:18:50,736 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=751 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:50,738 | TASK_DONE | worker=4 | task=751 | found=1 | nonce=3757391 | compute_ms=1.177 | idle_ms=150.460 | total_compute_ms=340.613 | total_idle_ms=28184.438
+2026-12-26 01:18:50,738 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=751 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:50,845 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:50,888 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=751 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:50,888 | ACKED | task=751 | tries=1 | rto=0.200
+2026-12-26 01:18:50,888 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=755 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:50,890 | TASK_DONE | worker=4 | task=755 | found=1 | nonce=3778034 | compute_ms=1.586 | idle_ms=150.638 | total_compute_ms=342.199 | total_idle_ms=28335.075
+2026-12-26 01:18:50,890 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=755 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:51,040 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=755 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:51,040 | ACKED | task=755 | tries=1 | rto=0.200
+2026-12-26 01:18:51,040 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=759 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:51,040 | TASK_DONE | worker=4 | task=759 | found=1 | nonce=3795084 | compute_ms=0.043 | idle_ms=150.343 | total_compute_ms=342.243 | total_idle_ms=28485.419
+2026-12-26 01:18:51,041 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=759 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:51,045 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:51,192 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=759 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:51,192 | ACKED | task=759 | tries=1 | rto=0.200
+2026-12-26 01:18:51,192 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=763 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:51,195 | TASK_DONE | worker=4 | task=763 | found=1 | nonce=3818143 | compute_ms=2.221 | idle_ms=151.826 | total_compute_ms=344.463 | total_idle_ms=28637.245
+2026-12-26 01:18:51,195 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=763 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:51,245 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:51,345 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=763 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:51,345 | ACKED | task=763 | tries=1 | rto=0.200
+2026-12-26 01:18:51,345 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=766 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:51,346 | TASK_DONE | worker=4 | task=766 | found=1 | nonce=3830757 | compute_ms=0.400 | idle_ms=150.595 | total_compute_ms=344.863 | total_idle_ms=28787.840
+2026-12-26 01:18:51,346 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=766 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:51,446 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:51,496 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=766 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:51,496 | ACKED | task=766 | tries=1 | rto=0.200
+2026-12-26 01:18:51,496 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=769 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:51,498 | TASK_DONE | worker=4 | task=769 | found=0 | nonce=0 | compute_ms=1.993 | idle_ms=150.283 | total_compute_ms=346.856 | total_idle_ms=28938.123
+2026-12-26 01:18:51,498 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=769 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:51,646 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:51,649 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=769 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:51,649 | ACKED | task=769 | tries=1 | rto=0.200
+2026-12-26 01:18:51,649 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=773 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:51,651 | TASK_DONE | worker=4 | task=773 | found=1 | nonce=3867159 | compute_ms=2.041 | idle_ms=150.573 | total_compute_ms=348.897 | total_idle_ms=29088.696
+2026-12-26 01:18:51,651 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=773 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:51,801 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=773 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:51,802 | ACKED | task=773 | tries=1 | rto=0.200
+2026-12-26 01:18:51,802 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=777 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:51,805 | TASK_DONE | worker=4 | task=777 | found=1 | nonce=3888796 | compute_ms=3.147 | idle_ms=150.640 | total_compute_ms=352.043 | total_idle_ms=29239.336
+2026-12-26 01:18:51,805 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=777 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:51,846 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:51,955 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=777 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:51,956 | ACKED | task=777 | tries=1 | rto=0.200
+2026-12-26 01:18:51,956 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=781 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:51,958 | TASK_DONE | worker=4 | task=781 | found=0 | nonce=0 | compute_ms=2.001 | idle_ms=150.784 | total_compute_ms=354.044 | total_idle_ms=29390.120
+2026-12-26 01:18:51,958 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=781 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:52,047 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:52,108 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=781 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:52,108 | ACKED | task=781 | tries=1 | rto=0.200
+2026-12-26 01:18:52,108 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=787 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:52,111 | TASK_DONE | worker=4 | task=787 | found=0 | nonce=0 | compute_ms=2.702 | idle_ms=150.622 | total_compute_ms=356.746 | total_idle_ms=29540.742
+2026-12-26 01:18:52,111 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=787 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:52,247 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:52,262 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=787 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:52,262 | ACKED | task=787 | tries=1 | rto=0.200
+2026-12-26 01:18:52,262 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=790 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:52,263 | TASK_DONE | worker=4 | task=790 | found=1 | nonce=3953663 | compute_ms=1.389 | idle_ms=150.567 | total_compute_ms=358.135 | total_idle_ms=29691.309
+2026-12-26 01:18:52,263 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=790 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:52,414 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=790 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:52,414 | ACKED | task=790 | tries=1 | rto=0.200
+2026-12-26 01:18:52,414 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=795 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:52,417 | TASK_DONE | worker=4 | task=795 | found=0 | nonce=0 | compute_ms=2.268 | idle_ms=150.886 | total_compute_ms=360.403 | total_idle_ms=29842.194
+2026-12-26 01:18:52,417 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=795 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:52,447 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:52,567 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=795 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:52,567 | ACKED | task=795 | tries=1 | rto=0.200
+2026-12-26 01:18:52,567 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=799 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:52,571 | TASK_DONE | worker=4 | task=799 | found=0 | nonce=0 | compute_ms=3.403 | idle_ms=150.509 | total_compute_ms=363.806 | total_idle_ms=29992.703
+2026-12-26 01:18:52,571 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=799 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:52,648 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:52,721 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=799 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:52,721 | ACKED | task=799 | tries=1 | rto=0.200
+2026-12-26 01:18:52,721 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=803 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:52,721 | TASK_DONE | worker=4 | task=803 | found=1 | nonce=4015143 | compute_ms=0.064 | idle_ms=150.371 | total_compute_ms=363.870 | total_idle_ms=30143.074
+2026-12-26 01:18:52,721 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=803 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:52,848 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:52,872 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=803 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:52,872 | ACKED | task=803 | tries=1 | rto=0.200
+2026-12-26 01:18:52,872 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=807 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:52,874 | TASK_DONE | worker=4 | task=807 | found=0 | nonce=0 | compute_ms=2.576 | idle_ms=150.553 | total_compute_ms=366.446 | total_idle_ms=30293.627
+2026-12-26 01:18:52,874 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=807 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:53,025 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=807 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:53,025 | ACKED | task=807 | tries=1 | rto=0.200
+2026-12-26 01:18:53,025 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=811 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:53,026 | TASK_DONE | worker=4 | task=811 | found=1 | nonce=4057181 | compute_ms=0.904 | idle_ms=150.282 | total_compute_ms=367.350 | total_idle_ms=30443.909
+2026-12-26 01:18:53,026 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=811 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:53,049 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:53,176 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=811 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:53,176 | ACKED | task=811 | tries=1 | rto=0.200
+2026-12-26 01:18:53,176 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=815 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:53,178 | TASK_DONE | worker=4 | task=815 | found=1 | nonce=4078101 | compute_ms=1.321 | idle_ms=150.532 | total_compute_ms=368.671 | total_idle_ms=30594.441
+2026-12-26 01:18:53,178 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=815 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:53,249 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:53,329 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=815 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:53,329 | ACKED | task=815 | tries=1 | rto=0.200
+2026-12-26 01:18:53,329 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=818 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:53,331 | TASK_DONE | worker=4 | task=818 | found=1 | nonce=4093837 | compute_ms=2.206 | idle_ms=151.100 | total_compute_ms=370.877 | total_idle_ms=30745.541
+2026-12-26 01:18:53,331 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=818 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:53,449 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:53,481 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=818 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:53,481 | ACKED | task=818 | tries=1 | rto=0.200
+2026-12-26 01:18:53,481 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=823 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:53,484 | TASK_DONE | worker=4 | task=823 | found=0 | nonce=0 | compute_ms=1.990 | idle_ms=150.405 | total_compute_ms=372.866 | total_idle_ms=30895.945
+2026-12-26 01:18:53,484 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=823 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:53,634 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=823 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:53,634 | ACKED | task=823 | tries=1 | rto=0.200
+2026-12-26 01:18:53,634 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=827 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:53,636 | TASK_DONE | worker=4 | task=827 | found=1 | nonce=4137490 | compute_ms=1.940 | idle_ms=150.732 | total_compute_ms=374.806 | total_idle_ms=31046.677
+2026-12-26 01:18:53,636 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=827 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:53,650 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:53,787 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=827 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:53,787 | ACKED | task=827 | tries=1 | rto=0.200
+2026-12-26 01:18:53,787 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=831 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:53,789 | TASK_DONE | worker=4 | task=831 | found=1 | nonce=4158935 | compute_ms=1.568 | idle_ms=150.456 | total_compute_ms=376.374 | total_idle_ms=31197.133
+2026-12-26 01:18:53,789 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=831 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:53,850 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:53,939 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=831 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:53,939 | ACKED | task=831 | tries=1 | rto=0.200
+2026-12-26 01:18:53,939 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=835 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:53,943 | TASK_DONE | worker=4 | task=835 | found=0 | nonce=0 | compute_ms=3.519 | idle_ms=150.640 | total_compute_ms=379.893 | total_idle_ms=31347.774
+2026-12-26 01:18:53,943 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=835 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:54,051 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:54,093 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=835 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:54,094 | ACKED | task=835 | tries=1 | rto=0.200
+2026-12-26 01:18:54,094 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=839 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:54,096 | TASK_DONE | worker=4 | task=839 | found=0 | nonce=0 | compute_ms=1.931 | idle_ms=150.602 | total_compute_ms=381.824 | total_idle_ms=31498.376
+2026-12-26 01:18:54,096 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=839 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:54,246 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=839 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:54,246 | ACKED | task=839 | tries=1 | rto=0.200
+2026-12-26 01:18:54,246 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=843 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:54,248 | TASK_DONE | worker=4 | task=843 | found=1 | nonce=4217595 | compute_ms=1.865 | idle_ms=150.531 | total_compute_ms=383.690 | total_idle_ms=31648.907
+2026-12-26 01:18:54,248 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=843 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:54,252 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:54,399 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=843 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:54,399 | ACKED | task=843 | tries=1 | rto=0.200
+2026-12-26 01:18:54,399 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=846 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:54,401 | TASK_DONE | worker=4 | task=846 | found=1 | nonce=4232765 | compute_ms=1.805 | idle_ms=150.787 | total_compute_ms=385.495 | total_idle_ms=31799.694
+2026-12-26 01:18:54,401 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=846 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:54,452 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:54,552 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=846 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:54,552 | ACKED | task=846 | tries=1 | rto=0.200
+2026-12-26 01:18:54,552 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=850 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:54,552 | TASK_DONE | worker=4 | task=850 | found=1 | nonce=4250261 | compute_ms=0.203 | idle_ms=151.065 | total_compute_ms=385.697 | total_idle_ms=31950.759
+2026-12-26 01:18:54,552 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=850 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:54,653 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:54,703 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=850 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:54,703 | ACKED | task=850 | tries=1 | rto=0.200
+2026-12-26 01:18:54,703 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=853 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:54,707 | TASK_DONE | worker=4 | task=853 | found=0 | nonce=0 | compute_ms=4.168 | idle_ms=150.760 | total_compute_ms=389.865 | total_idle_ms=32101.520
+2026-12-26 01:18:54,707 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=853 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:54,853 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:54,858 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=853 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:54,858 | ACKED | task=853 | tries=1 | rto=0.200
+2026-12-26 01:18:54,858 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=859 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:54,859 | TASK_DONE | worker=4 | task=859 | found=1 | nonce=4295997 | compute_ms=0.682 | idle_ms=150.939 | total_compute_ms=390.547 | total_idle_ms=32252.458
+2026-12-26 01:18:54,859 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=859 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:55,010 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=859 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:55,010 | ACKED | task=859 | tries=1 | rto=0.200
+2026-12-26 01:18:55,011 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=862 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:55,013 | TASK_DONE | worker=4 | task=862 | found=0 | nonce=0 | compute_ms=2.566 | idle_ms=151.471 | total_compute_ms=393.113 | total_idle_ms=32403.929
+2026-12-26 01:18:55,013 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=862 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:55,054 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:55,164 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=862 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:55,164 | ACKED | task=862 | tries=1 | rto=0.200
+2026-12-26 01:18:55,164 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=867 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:55,164 | TASK_DONE | worker=4 | task=867 | found=1 | nonce=4335003 | compute_ms=0.015 | idle_ms=150.876 | total_compute_ms=393.128 | total_idle_ms=32554.805
+2026-12-26 01:18:55,164 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=867 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:55,254 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:55,315 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=867 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:55,315 | ACKED | task=867 | tries=1 | rto=0.200
+2026-12-26 01:18:55,315 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=869 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:55,316 | TASK_DONE | worker=4 | task=869 | found=1 | nonce=4345747 | compute_ms=0.592 | idle_ms=150.536 | total_compute_ms=393.720 | total_idle_ms=32705.342
+2026-12-26 01:18:55,316 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=869 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:55,454 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:55,466 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=869 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:55,466 | ACKED | task=869 | tries=1 | rto=0.200
+2026-12-26 01:18:55,466 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=872 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:55,467 | TASK_DONE | worker=4 | task=872 | found=1 | nonce=4360627 | compute_ms=0.250 | idle_ms=150.608 | total_compute_ms=393.969 | total_idle_ms=32855.950
+2026-12-26 01:18:55,467 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=872 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:55,617 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=872 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:55,617 | ACKED | task=872 | tries=1 | rto=0.200
+2026-12-26 01:18:55,617 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=876 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:55,618 | TASK_DONE | worker=4 | task=876 | found=1 | nonce=4381964 | compute_ms=0.760 | idle_ms=150.602 | total_compute_ms=394.729 | total_idle_ms=33006.551
+2026-12-26 01:18:55,618 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=876 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:55,654 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:55,768 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=876 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:55,769 | ACKED | task=876 | tries=1 | rto=0.200
+2026-12-26 01:18:55,769 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=880 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:55,769 | TASK_DONE | worker=4 | task=880 | found=1 | nonce=4400206 | compute_ms=0.187 | idle_ms=150.592 | total_compute_ms=394.916 | total_idle_ms=33157.144
+2026-12-26 01:18:55,769 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=880 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:55,855 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:55,920 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=880 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:55,920 | ACKED | task=880 | tries=1 | rto=0.200
+2026-12-26 01:18:55,920 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=884 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:55,922 | TASK_DONE | worker=4 | task=884 | found=1 | nonce=4422089 | compute_ms=1.794 | idle_ms=150.769 | total_compute_ms=396.710 | total_idle_ms=33307.912
+2026-12-26 01:18:55,922 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=884 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:56,055 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:56,072 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=884 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:56,073 | ACKED | task=884 | tries=1 | rto=0.200
+2026-12-26 01:18:56,073 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=888 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:56,074 | TASK_DONE | worker=4 | task=888 | found=1 | nonce=4441247 | compute_ms=1.003 | idle_ms=150.856 | total_compute_ms=397.713 | total_idle_ms=33458.768
+2026-12-26 01:18:56,074 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=888 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:56,224 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=888 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:56,225 | ACKED | task=888 | tries=1 | rto=0.200
+2026-12-26 01:18:56,225 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=892 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:56,225 | TASK_DONE | worker=4 | task=892 | found=1 | nonce=4460538 | compute_ms=0.461 | idle_ms=150.691 | total_compute_ms=398.174 | total_idle_ms=33609.458
+2026-12-26 01:18:56,225 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=892 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:56,255 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:56,376 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=892 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:56,376 | ACKED | task=892 | tries=1 | rto=0.200
+2026-12-26 01:18:56,376 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=896 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:56,376 | TASK_DONE | worker=4 | task=896 | found=1 | nonce=4480667 | compute_ms=0.282 | idle_ms=150.571 | total_compute_ms=398.456 | total_idle_ms=33760.029
+2026-12-26 01:18:56,376 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=896 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:56,456 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:56,527 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=896 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:56,527 | ACKED | task=896 | tries=1 | rto=0.200
+2026-12-26 01:18:56,527 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=900 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:56,529 | TASK_DONE | worker=4 | task=900 | found=1 | nonce=4502707 | compute_ms=2.205 | idle_ms=150.697 | total_compute_ms=400.661 | total_idle_ms=33910.726
+2026-12-26 01:18:56,529 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=900 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:56,656 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:56,680 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=900 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:56,680 | ACKED | task=900 | tries=1 | rto=0.200
+2026-12-26 01:18:56,680 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=904 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:56,684 | TASK_DONE | worker=4 | task=904 | found=0 | nonce=0 | compute_ms=3.227 | idle_ms=150.844 | total_compute_ms=403.888 | total_idle_ms=34061.571
+2026-12-26 01:18:56,684 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=904 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:56,834 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=904 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:56,834 | ACKED | task=904 | tries=1 | rto=0.200
+2026-12-26 01:18:56,834 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=908 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:56,835 | TASK_DONE | worker=4 | task=908 | found=1 | nonce=4541110 | compute_ms=0.944 | idle_ms=150.804 | total_compute_ms=404.831 | total_idle_ms=34212.375
+2026-12-26 01:18:56,836 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=908 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:56,856 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:56,986 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=908 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:56,986 | ACKED | task=908 | tries=1 | rto=0.200
+2026-12-26 01:18:56,986 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=912 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:56,988 | TASK_DONE | worker=4 | task=912 | found=1 | nonce=4563490 | compute_ms=1.417 | idle_ms=150.743 | total_compute_ms=406.249 | total_idle_ms=34363.118
+2026-12-26 01:18:56,988 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=912 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:57,057 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:57,139 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=912 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:57,139 | ACKED | task=912 | tries=1 | rto=0.200
+2026-12-26 01:18:57,139 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=916 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:57,143 | TASK_DONE | worker=4 | task=916 | found=0 | nonce=0 | compute_ms=4.321 | idle_ms=150.835 | total_compute_ms=410.570 | total_idle_ms=34513.953
+2026-12-26 01:18:57,143 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=916 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:57,257 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:57,294 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=916 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:57,294 | ACKED | task=916 | tries=1 | rto=0.200
+2026-12-26 01:18:57,294 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=921 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:57,296 | TASK_DONE | worker=4 | task=921 | found=0 | nonce=0 | compute_ms=2.008 | idle_ms=150.545 | total_compute_ms=412.577 | total_idle_ms=34664.498
+2026-12-26 01:18:57,296 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=921 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:57,448 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=921 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:57,449 | ACKED | task=921 | tries=1 | rto=0.200
+2026-12-26 01:18:57,449 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=926 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:57,449 | TASK_DONE | worker=4 | task=926 | found=1 | nonce=4630443 | compute_ms=0.247 | idle_ms=152.542 | total_compute_ms=412.825 | total_idle_ms=34817.040
+2026-12-26 01:18:57,449 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=926 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:57,457 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:57,599 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=926 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:57,600 | ACKED | task=926 | tries=1 | rto=0.200
+2026-12-26 01:18:57,600 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=929 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:57,600 | TASK_DONE | worker=4 | task=929 | found=1 | nonce=4645327 | compute_ms=0.289 | idle_ms=150.810 | total_compute_ms=413.114 | total_idle_ms=34967.851
+2026-12-26 01:18:57,600 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=929 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:57,658 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:57,751 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=929 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:57,751 | ACKED | task=929 | tries=1 | rto=0.200
+2026-12-26 01:18:57,751 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=932 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:57,751 | TASK_DONE | worker=4 | task=932 | found=1 | nonce=4660010 | compute_ms=0.030 | idle_ms=150.919 | total_compute_ms=413.144 | total_idle_ms=35118.769
+2026-12-26 01:18:57,751 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=932 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:57,858 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:57,902 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=932 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:57,902 | ACKED | task=932 | tries=1 | rto=0.200
+2026-12-26 01:18:57,902 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=936 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:57,902 | TASK_DONE | worker=4 | task=936 | found=1 | nonce=4680025 | compute_ms=0.041 | idle_ms=150.787 | total_compute_ms=413.185 | total_idle_ms=35269.556
+2026-12-26 01:18:57,902 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=936 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:58,053 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=936 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:58,053 | ACKED | task=936 | tries=1 | rto=0.200
+2026-12-26 01:18:58,053 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=940 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:58,055 | TASK_DONE | worker=4 | task=940 | found=1 | nonce=4702359 | compute_ms=2.191 | idle_ms=150.770 | total_compute_ms=415.377 | total_idle_ms=35420.327
+2026-12-26 01:18:58,056 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=940 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:58,058 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:58,206 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=940 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:58,206 | ACKED | task=940 | tries=1 | rto=0.200
+2026-12-26 01:18:58,206 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=944 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:58,210 | TASK_DONE | worker=4 | task=944 | found=0 | nonce=0 | compute_ms=3.909 | idle_ms=150.752 | total_compute_ms=419.286 | total_idle_ms=35571.079
+2026-12-26 01:18:58,211 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=944 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:58,259 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:58,361 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=944 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:58,361 | ACKED | task=944 | tries=1 | rto=0.200
+2026-12-26 01:18:58,361 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=948 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:58,364 | TASK_DONE | worker=4 | task=948 | found=1 | nonce=4742353 | compute_ms=2.502 | idle_ms=150.659 | total_compute_ms=421.787 | total_idle_ms=35721.738
+2026-12-26 01:18:58,364 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=948 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:58,459 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:58,515 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=948 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:58,515 | ACKED | task=948 | tries=1 | rto=0.200
+2026-12-26 01:18:58,515 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=952 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:58,515 | TASK_DONE | worker=4 | task=952 | found=1 | nonce=4760370 | compute_ms=0.162 | idle_ms=150.596 | total_compute_ms=421.949 | total_idle_ms=35872.334
+2026-12-26 01:18:58,515 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=952 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:58,659 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:58,665 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=952 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:58,666 | ACKED | task=952 | tries=1 | rto=0.200
+2026-12-26 01:18:58,666 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=956 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:58,669 | TASK_DONE | worker=4 | task=956 | found=0 | nonce=0 | compute_ms=3.779 | idle_ms=150.652 | total_compute_ms=425.728 | total_idle_ms=36022.986
+2026-12-26 01:18:58,670 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=956 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:58,820 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=956 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:58,820 | ACKED | task=956 | tries=1 | rto=0.200
+2026-12-26 01:18:58,820 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=960 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:58,822 | TASK_DONE | worker=4 | task=960 | found=1 | nonce=4802463 | compute_ms=1.647 | idle_ms=150.572 | total_compute_ms=427.375 | total_idle_ms=36173.559
+2026-12-26 01:18:58,822 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=960 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:58,860 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:58,973 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=960 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:58,973 | ACKED | task=960 | tries=1 | rto=0.200
+2026-12-26 01:18:58,973 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=966 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:58,974 | TASK_DONE | worker=4 | task=966 | found=1 | nonce=4831085 | compute_ms=1.522 | idle_ms=150.966 | total_compute_ms=428.897 | total_idle_ms=36324.525
+2026-12-26 01:18:58,975 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=966 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:59,061 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:59,125 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=966 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:59,125 | ACKED | task=966 | tries=1 | rto=0.200
+2026-12-26 01:18:59,125 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=969 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:59,126 | TASK_DONE | worker=4 | task=969 | found=1 | nonce=4845598 | compute_ms=0.511 | idle_ms=150.582 | total_compute_ms=429.408 | total_idle_ms=36475.107
+2026-12-26 01:18:59,126 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=969 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:59,262 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:59,277 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=969 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:59,277 | ACKED | task=969 | tries=1 | rto=0.200
+2026-12-26 01:18:59,277 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=972 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:59,281 | TASK_DONE | worker=4 | task=972 | found=0 | nonce=0 | compute_ms=3.968 | idle_ms=151.420 | total_compute_ms=433.376 | total_idle_ms=36626.527
+2026-12-26 01:18:59,281 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=972 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:59,432 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=972 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:59,432 | ACKED | task=972 | tries=1 | rto=0.200
+2026-12-26 01:18:59,432 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=977 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:59,434 | TASK_DONE | worker=4 | task=977 | found=1 | nonce=4886892 | compute_ms=1.643 | idle_ms=150.637 | total_compute_ms=435.019 | total_idle_ms=36777.164
+2026-12-26 01:18:59,434 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=977 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:59,462 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:59,585 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=977 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:59,585 | ACKED | task=977 | tries=1 | rto=0.200
+2026-12-26 01:18:59,585 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=980 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:59,589 | TASK_DONE | worker=4 | task=980 | found=1 | nonce=4904752 | compute_ms=3.864 | idle_ms=150.831 | total_compute_ms=438.883 | total_idle_ms=36927.995
+2026-12-26 01:18:59,589 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=980 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:59,663 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:59,739 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=980 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:59,740 | ACKED | task=980 | tries=1 | rto=0.200
+2026-12-26 01:18:59,740 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=984 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:59,743 | TASK_DONE | worker=4 | task=984 | found=0 | nonce=0 | compute_ms=3.641 | idle_ms=150.872 | total_compute_ms=442.525 | total_idle_ms=37078.867
+2026-12-26 01:18:59,744 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=984 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:18:59,863 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:18:59,894 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=984 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:18:59,894 | ACKED | task=984 | tries=1 | rto=0.200
+2026-12-26 01:18:59,894 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=990 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:18:59,898 | TASK_DONE | worker=4 | task=990 | found=1 | nonce=4954657 | compute_ms=3.272 | idle_ms=150.846 | total_compute_ms=445.797 | total_idle_ms=37229.714
+2026-12-26 01:18:59,898 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=990 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:19:00,048 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=990 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:19:00,048 | ACKED | task=990 | tries=1 | rto=0.200
+2026-12-26 01:19:00,048 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=995 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:19:00,050 | TASK_DONE | worker=4 | task=995 | found=1 | nonce=4978370 | compute_ms=1.314 | idle_ms=150.401 | total_compute_ms=447.110 | total_idle_ms=37380.115
+2026-12-26 01:19:00,050 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=995 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:19:00,063 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:00,200 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=995 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:19:00,200 | ACKED | task=995 | tries=1 | rto=0.200
+2026-12-26 01:19:00,200 | RECV | TASK_DISPATCH | peer=('127.0.0.1', 9000) | worker=4 | task=999 | attempt=1 | frag=0/1 | bytes=33
+2026-12-26 01:19:00,201 | TASK_DONE | worker=4 | task=999 | found=1 | nonce=4996821 | compute_ms=1.016 | idle_ms=150.559 | total_compute_ms=448.126 | total_idle_ms=37530.673
+2026-12-26 01:19:00,201 | SEND | TASK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=999 | attempt=1 | frag=0/1 | bytes=25
+2026-12-26 01:19:00,264 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:00,352 | RECV | ACK_RESULT | peer=('127.0.0.1', 9000) | worker=4 | task=999 | attempt=1 | frag=0/1 | bytes=16
+2026-12-26 01:19:00,352 | ACKED | task=999 | tries=1 | rto=0.200
+2026-12-26 01:19:00,464 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:00,664 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:00,865 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:01,065 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:01,265 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:01,466 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:01,666 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:01,866 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:02,067 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:02,267 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:02,468 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:02,668 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:02,868 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:03,069 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:03,269 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:03,470 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:03,670 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:03,870 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:04,071 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:04,271 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:04,472 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:04,672 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:04,872 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:05,073 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:05,273 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:05,473 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:05,674 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:05,875 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:06,075 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:06,275 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:06,476 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:06,676 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:06,876 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:07,077 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:07,277 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:07,478 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:07,678 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:07,879 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:08,079 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:08,279 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:08,480 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:08,680 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:08,881 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:09,083 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:09,283 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:09,484 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:09,684 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:09,885 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:10,085 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:10,286 | SEND | HEARTBEAT | peer=('127.0.0.1', 9000) | worker=4 | task=0 | attempt=0 | frag=0/1 | bytes=24
+2026-12-26 01:19:10,354 | STOP | idle timeout | tasks=250 | executions=250 | cache_hits=0 | retransmissions=0 | total_compute_ms=448.126 | total_idle_ms=37530.673
