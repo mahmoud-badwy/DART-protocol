@@ -5,59 +5,78 @@
   "missing_count": 0,
   "exactly_once": true,
   "total_completion_time_ms": 21803.0,
-  "reassigned_task_count": 126,
-  "duplicate_results_dropped": 160,
+  "reassigned_task_count": 115,
+  "reassign_events": 126,
+  "duplicate_results_dropped": 105,
   "dropped_packets": 55,
+  "workers_registered": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "accepted_per_worker": {
+    "1": 244,
+    "2": 216,
+    "3": 283,
+    "4": 257
+  },
+  "worker_idle_time_ms": 83728.2,
+  "worker_compute_time_ms": 1242.5,
+  "retransmissions": 275,
+  "executions": 1019,
+  "cache_hits": 1,
+  "give_ups": 18,
+  "max_result_tries": 5,
+  "workers_seen": 4,
   "workers": {
-    "worker_3178.csv": {
-      "compute_ms": 331.4,
-      "idle_ms": 20267.2,
-      "retransmissions": 65
+    "worker_1/worker_3178.csv": {
+      "worker_id": 1,
+      "compute_ms": 301.4,
+      "idle_ms": 20267.9,
+      "executions": 248,
+      "cache_hits": 1,
+      "retransmissions": 65,
+      "give_ups": 4,
+      "max_result_tries": 5
     },
-    "worker_3178_summary.csv": {
-      "compute_ms": 0.0,
-      "idle_ms": 0.0,
-      "retransmissions": 0
+    "worker_2/worker_3179.csv": {
+      "worker_id": 2,
+      "compute_ms": 267.8,
+      "idle_ms": 21510.2,
+      "executions": 220,
+      "cache_hits": 0,
+      "retransmissions": 67,
+      "give_ups": 3,
+      "max_result_tries": 5
     },
-    "worker_3179.csv": {
-      "compute_ms": 293.5,
-      "idle_ms": 21509.3,
-      "retransmissions": 67
+    "worker_3/worker_3180.csv": {
+      "worker_id": 4,
+      "compute_ms": 316.2,
+      "idle_ms": 21039.1,
+      "executions": 264,
+      "cache_hits": 0,
+      "retransmissions": 75,
+      "give_ups": 7,
+      "max_result_tries": 5
     },
-    "worker_3179_summary.csv": {
-      "compute_ms": 0.0,
-      "idle_ms": 0.0,
-      "retransmissions": 0
-    },
-    "worker_3180.csv": {
-      "compute_ms": 346.8,
-      "idle_ms": 21038.2,
-      "retransmissions": 75
-    },
-    "worker_3180_summary.csv": {
-      "compute_ms": 0.0,
-      "idle_ms": 0.0,
-      "retransmissions": 0
-    },
-    "worker_3181.csv": {
-      "compute_ms": 392.2,
-      "idle_ms": 20910.0,
-      "retransmissions": 68
-    },
-    "worker_3181_summary.csv": {
-      "compute_ms": 0.0,
-      "idle_ms": 0.0,
-      "retransmissions": 0
+    "worker_4/worker_3181.csv": {
+      "worker_id": 3,
+      "compute_ms": 357.1,
+      "idle_ms": 20911.0,
+      "executions": 287,
+      "cache_hits": 0,
+      "retransmissions": 68,
+      "give_ups": 4,
+      "max_result_tries": 5
     }
   },
-  "worker_idle_time_ms": 83724.8,
-  "worker_compute_time_ms": 1363.9,
-  "retransmissions": 275,
+  "killed_worker": null,
   "scenario": "loss10",
   "run": "5",
   "seed": "5",
   "status": "PASS",
   "note": "",
-  "server_log": "/root/dart/results/loss10_20261226_011429_seed5/server/server.log",
-  "run_dir": "/root/dart/results/loss10_20261226_011429_seed5"
+  "server_log": "results/loss10_20261226_011429_seed5/server/server_packets.csv",
+  "run_dir": "results/loss10_20261226_011429_seed5"
 }
