@@ -11,12 +11,14 @@ from pathlib import Path
 
 METRICS = ["total_completion_time_ms", "reassigned_task_count",
            "duplicate_results_dropped", "worker_idle_time_ms",
-           "worker_compute_time_ms", "retransmissions", "tasks_done"]
+           "worker_compute_time_ms", "retransmissions", "executions", "cache_hits",
+           "give_ups", "max_result_tries", "tasks_done"]
 
 
 def main():
     path = Path(sys.argv[1] if len(sys.argv) > 1 else "results/summary.csv")
-    rows = list(csv.DictReader(path.open(newline="", encoding="utf-8")))
+    with path.open(newline="", encoding="utf-8") as handle:
+        rows = list(csv.DictReader(handle))
     groups = defaultdict(list)
     for row in rows:
         groups[row["scenario"]].append(row)

@@ -152,7 +152,7 @@ run_one() {
 
   cleanup_run
   python3 "$HERE/check_run.py" "$dir" --scenario "$sc" --run "$run" --seed "$seed" \
-    --summary "$SUMMARY" ${note:+--note "$note"}
+    --workers "$WORKERS" --summary "$SUMMARY" ${note:+--note "$note"}
 }
 
 echo "DART experiments | scenarios: $SCENARIOS| runs: $RUNS | timeout: ${TIMEOUT}s | iface: $IFACE"
